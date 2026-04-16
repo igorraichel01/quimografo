@@ -1,0 +1,80 @@
+(ExpressProject "CL035_03_01"
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (NoModify)
+    (File ".\cl035_03_01.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (BOM_Scope "0")
+    (BOM_Mode "0")
+    (BOM_Report_File
+       "O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\CL035_03_01.BOM")
+    (BOM_Merge_Include "FALSE")
+    (BOM_Property_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_Header "Item\tQuantity\tReference\tPart")
+    (BOM_Include_File
+       "O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\CL035_03_01.INC")
+    (BOM_Include_File_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_One_Part_Per_Line "FALSE")
+    (Open_BOM_in_Excel "FALSE")
+    (BOM_View_Output "FALSE")
+    (Netlist_TAB "3")
+    (LAYOUT_Netlist_File "CL035_03_01.MNL")
+    (LAYOUT_PCB_Footprint "{PCB Footprint}")
+    (TRUE)
+    (LAYOUT_Units "0")
+    (TRUE)
+    (TRUE)
+    (TRUE))
+  (Folder "Outputs"
+    (File ".\cl035_03_01.mnl"
+      (Type "LAYOUT Netlist File"))
+    (File ".\cl035_03_01.bom"
+      (Type "Report")))
+  (Folder "Referenced Projects")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\cl035_03_01.dsn")
+      (Path "Design Resources" ".\cl035_03_01.dsn" "SCHEMATIC1")
+      (Path "Outputs")
+      (Select "Design Resources" ".\cl035_03_01.dsn" "SCHEMATIC1"
+         "principal_01"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -4 -23 0 200 0 332"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 12 1267 0 513")
+        (Scroll "-175 0")
+        (Zoom "57")
+        (Occurrence "/"))
+      (Path
+         "O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\CL035_03_01.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "principal_01"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 51 1173 74 433")
+        (Scroll "-108 0")
+        (Zoom "57")
+        (Occurrence "/"))
+      (Path
+         "O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\CL035_03_01.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "principal_02")))
+  (MPSSessionName "fabio")
+  (PartMRUSelector
+    (CON10A
+      (FullPartName "CON10A.Normal")
+      (LibraryName "C:\CADENCE\SPB_16.3\TOOLS\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0")))
+  (ISPCBBASICLICENSE "false"))

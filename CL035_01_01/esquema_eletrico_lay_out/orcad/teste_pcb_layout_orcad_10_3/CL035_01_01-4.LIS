@@ -1,0 +1,14 @@
+AutoECO Report
+FILE-A: O:\PROJETOS\CL\CL035\CL035_01_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_01_01-3.MAX
+FILE-B: O:\PROJETOS\CL\CL035\CL035_01_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_01_01.MNL
+If "*EOF*" immediately follows, no changes were made
+Deleting Y1.4 from net GND
+Deleting Y1.3 from net GND
+Adding U1.12 to net GND
+Deleting U1.12 from net +5V
+Adding C8.1 to net +5V
+Adding U1.11 to net +5V
+Adding CON4.8 to net RELE
+Deleting net N04254
+*EOF*
+No errors found

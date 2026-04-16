@@ -1,0 +1,32 @@
+[PROJECT]
+Target=quimog_pneum_teclado_led_fone.HEX
+Development_Mode=2
+Processor=0x4610
+ToolSuite=CCS
+
+[Directories]
+Include=
+Library=
+LinkerScript=
+
+[Target Data]
+FileList=quimog_pneum_teclado_led_fone.c;
+BuildTool=C-COMPILER
+OptionString=+FH
+AdditionalOptionString=
+BuildRequired=1
+
+[quimog_pneum_teclado_led_fone.c]
+Type=4
+Path=
+FileList=
+BuildTool=
+OptionString=
+AdditionalOptionString=
+
+[mru-list]
+1=O:\projetos\cl\cl035\CONCEP~1\PROGRA~1\PIC18F~1\TECLAD~1\QUIMOG~1.C
+
+[Windows]
+0=0000 O:\projetos\cl\cl035\CONCEP~1\PROGRA~1\PIC18F~1\TECLAD~1\QUIMOG~1.C 0 0 796 451 3 0
+

@@ -1,0 +1,31 @@
+CL035 - Esquema elétrico - cartão principal  Revised: Wednesday, February 08, 2012
+CL035_01_01          Revision: -
+
+CIDEPE
+
+
+
+
+
+Bill Of Materials       February 8,2012      14:16:00	Page1
+
+Item	Quantity	Reference	Part
+______________________________________________
+
+1	2	CON1,CON2	CON9
+2	1	CON4	CON10A
+3	3	C1,C2,C5	100uF/25V
+4	4	C3,C4,C8,C9	100nF/63V
+5	2	C6,C7	18pF/50V
+6	4	D1,D2,D3,D4	1N4148
+7	1	L1	INDUCTOR
+8	6	Q2,Q3,Q4,Q5,Q6,Q7	BC547
+9	1	Q8	BC557
+10	16	R1,R2,R3,R4,R5,R6,R7,R8,	10K-1/8W-1%
+		R9,R10,R12,R14,R16,R18,
+		R21,R24
+11	8	R11,R13,R15,R17,R19,R20,	470R-1/8W-5%
+		R22,R23
+12	1	U1	PIC18F4610I_P
+13	1	U2	LM7805
+14	1	Y1	20MHz

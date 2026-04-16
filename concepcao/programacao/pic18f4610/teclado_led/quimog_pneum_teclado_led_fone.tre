@@ -1,0 +1,6 @@
+ÀÄquimog_pneum_teclado_led_fone
+   ÀÄMAIN  0/196  Ram=1
+      ÃÄ??0??
+      ÃÄescreve_display  0/128  Ram=1
+      ÃÄescreve_display  0/128  Ram=1
+      ÀÄ@delay_ms1  0/40  Ram=1

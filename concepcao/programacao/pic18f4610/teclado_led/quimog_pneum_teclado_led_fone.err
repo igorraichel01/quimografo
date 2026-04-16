@@ -1,0 +1,18 @@
+>>> Warning 203 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 231(1,1): Condition always TRUE
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 56(9,17): Variable never used:   auxiliar
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 57(9,22): Variable never used:   intermediario
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 58(4,13): Variable never used:   valor_adc
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 63(4,27): Variable never used:   valor_tecla_equipamento
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 64(4,21): Variable never used:   valor_tecla_reset
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 66(7,18): Variable never used:   sinal_atual
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 67(7,21): Variable never used:   sinal_anterior
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 68(17,27): Variable never used:   erro_atual
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 69(17,30): Variable never used:   erro_anterior
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 71(17,26): Variable never used:   parcela_a
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 72(17,26): Variable never used:   parcela_b
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 73(17,26): Variable never used:   parcela_c
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 74(17,26): Variable never used:   parcela_d
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 76(17,28): Variable never used:   sinal_saida
+>>> Warning 202 "O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c" Line 79(17,23): Variable never used:   sensor
+      Memory usage:   ROM=1%      RAM=1% - 1%
+      0 Errors,  16 Warnings.

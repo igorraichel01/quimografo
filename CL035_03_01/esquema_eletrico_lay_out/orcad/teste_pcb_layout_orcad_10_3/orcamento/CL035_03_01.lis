@@ -1,0 +1,241 @@
+Post Processor Report
+OrCAD FILE: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.MAX
+Mon Jan 02 11:19:02 2012
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.TOP
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.TOP:
+---------------------------------------------------------
+D10:  0.0984 ROUND  --       0 Draws,      50 Flashes
+D11:  0.0787 ROUND  --       0 Draws,     211 Flashes
+D12:  0.0787 SQUARE --       0 Draws,      14 Flashes
+D13:  0.1378 ROUND  --       0 Draws,       3 Flashes
+D14:  0.0472 x 0.0551 OBLONG    -----       8 Flashes
+D15:  0.0472 x 0.0551 RECTANGLE -----       4 Flashes
+D16:  0.0500 ROUND  --       0 Draws,      45 Flashes
+D17:  0.0120 ROUND  --     551 Draws,       0 Flashes
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+---------------------------------------------------------
+  9 D-Codes      -----     551 Draws,     670 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.BOT
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.BOT:
+---------------------------------------------------------
+D17:  0.0120 ROUND  --     383 Draws,       0 Flashes
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D19:  0.0984 ROUND  --       0 Draws,      50 Flashes
+D20:  0.0787 ROUND  --       0 Draws,     211 Flashes
+D21:  0.0787 SQUARE --       0 Draws,      14 Flashes
+D22:  0.1378 ROUND  --       0 Draws,       3 Flashes
+D23:  0.0472 x 0.0590 OBLONG    -----       8 Flashes
+D24:  0.0472 x 0.0551 RECTANGLE -----       4 Flashes
+D25:  0.0500 ROUND  --       0 Draws,      45 Flashes
+D26:  0.0197 ROUND  --      10 Draws,       0 Flashes
+---------------------------------------------------------
+ 10 D-Codes      -----     393 Draws,     670 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.GND
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.GND:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D19:  0.0984 ROUND  --       0 Draws,     102 Flashes
+D27:  0.1063 ROUND  --       0 Draws,      50 Flashes
+D28:  0.0866 ROUND  --       0 Draws,     103 Flashes
+D29:  0.0866 SQUARE --       0 Draws,      14 Flashes
+D30:  0.1575 ROUND  --       0 Draws,       3 Flashes
+D31:  0.0827 ROUND  --       0 Draws,       6 Flashes
+D32:  0.0512 x 0.0590 OBLONG    -----       8 Flashes
+D33:  0.0512 x 0.0590 RECTANGLE -----       4 Flashes
+D34:  0.0750 ROUND  --       0 Draws,      45 Flashes
+D35:  0.0039 ROUND  --       4 Draws,       0 Flashes
+---------------------------------------------------------
+ 11 D-Codes      -----       4 Draws,     670 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.PWR
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.PWR:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D19:  0.0984 ROUND  --       0 Draws,     102 Flashes
+D27:  0.1063 ROUND  --       0 Draws,      50 Flashes
+D28:  0.0866 ROUND  --       0 Draws,     103 Flashes
+D29:  0.0866 SQUARE --       0 Draws,      14 Flashes
+D30:  0.1575 ROUND  --       0 Draws,       3 Flashes
+D31:  0.0827 ROUND  --       0 Draws,       6 Flashes
+D32:  0.0512 x 0.0590 OBLONG    -----       8 Flashes
+D33:  0.0512 x 0.0590 RECTANGLE -----       4 Flashes
+D34:  0.0750 ROUND  --       0 Draws,      45 Flashes
+D35:  0.0039 ROUND  --       4 Draws,       0 Flashes
+---------------------------------------------------------
+ 11 D-Codes      -----       4 Draws,     670 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.SMT
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.SMT:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D19:  0.0984 ROUND  --       0 Draws,      50 Flashes
+D20:  0.0787 ROUND  --       0 Draws,     109 Flashes
+D21:  0.0787 SQUARE --       0 Draws,      14 Flashes
+D22:  0.1378 ROUND  --       0 Draws,       3 Flashes
+D24:  0.0472 x 0.0551 RECTANGLE -----       4 Flashes
+D28:  0.0866 ROUND  --       0 Draws,     102 Flashes
+D36:  0.0472 x 0.0551 OBLONG    -----       8 Flashes
+D37:  0.0550 ROUND  --       0 Draws,      45 Flashes
+---------------------------------------------------------
+  9 D-Codes      -----       0 Draws,     670 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.SMB
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.SMB:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D38:  0.0984 ROUND  --       0 Draws,      50 Flashes
+D39:  0.0787 ROUND  --       0 Draws,     109 Flashes
+D40:  0.0787 SQUARE --       0 Draws,      14 Flashes
+D41:  0.1378 ROUND  --       0 Draws,       3 Flashes
+D42:  0.0866 ROUND  --       0 Draws,     102 Flashes
+D43:  0.0472 x 0.0551 OBLONG    -----       8 Flashes
+D44:  0.0472 x 0.0551 RECTANGLE -----       4 Flashes
+D45:  0.0550 ROUND  --       0 Draws,      45 Flashes
+---------------------------------------------------------
+  9 D-Codes      -----       0 Draws,     670 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.SST
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.SST:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D46:  0.0080 ROUND  --     853 Draws,       0 Flashes
+D47:  0.0079 ROUND  --    1281 Draws,       0 Flashes
+D48:  0.0100 ROUND  --      56 Draws,       0 Flashes
+---------------------------------------------------------
+  4 D-Codes      -----    2190 Draws,     335 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.SSB
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.SSB:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D35:  0.0039 ROUND  --      31 Draws,       0 Flashes
+D48:  0.0100 ROUND  --     127 Draws,       0 Flashes
+D49:  0.0010 ROUND  --       1 Draws,       0 Flashes
+---------------------------------------------------------
+  4 D-Codes      -----     159 Draws,     335 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.AST
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.AST:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D35:  0.0039 ROUND  --       4 Draws,       0 Flashes
+D46:  0.0080 ROUND  --     207 Draws,       0 Flashes
+D47:  0.0079 ROUND  --     275 Draws,       0 Flashes
+D50:  0.0394 ROUND  --       0 Draws,      42 Flashes
+D51:  0.0787 ROUND  --       0 Draws,      97 Flashes
+D52:  0.0787 SQUARE --       0 Draws,      14 Flashes
+D53:  0.0472 x 0.0551 OBLONG    -----       8 Flashes
+D54:  0.0472 x 0.0551 RECTANGLE -----       4 Flashes
+---------------------------------------------------------
+  9 D-Codes      -----     486 Draws,     500 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.DRD
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.DRD:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D35:  0.0039 ROUND  --       4 Draws,       0 Flashes
+D48:  0.0100 ROUND  --    2505 Draws,       0 Flashes
+---------------------------------------------------------
+  3 D-Codes      -----    2509 Draws,     335 Flashes
+
+*********************************************************
+
+Output file: \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.FAB
+
+Aperture totals for \\TSCLIENT\O\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\ORCAMENTO\CL035_03_01.FAB:
+---------------------------------------------------------
+D18:  0.0140 ROUND  --       0 Draws,     335 Flashes
+D35:  0.0039 ROUND  --       4 Draws,       0 Flashes
+D55:  0.0280 ROUND  --       0 Draws,      45 Flashes
+---------------------------------------------------------
+  3 D-Codes      -----       4 Draws,     380 Flashes
+
+
+*********************************************************
+
+Aperture totals for entire project:
+---------------------------------------------------------
+D10:  0.0984 ROUND  --       0 Draws,      50 Flashes
+D11:  0.0787 ROUND  --       0 Draws,     211 Flashes
+D12:  0.0787 SQUARE --       0 Draws,      14 Flashes
+D13:  0.1378 ROUND  --       0 Draws,       3 Flashes
+D14:  0.0472 x 0.0551 OBLONG    -----       8 Flashes
+D15:  0.0472 x 0.0551 RECTANGLE -----       4 Flashes
+D16:  0.0500 ROUND  --       0 Draws,      45 Flashes
+D17:  0.0120 ROUND  --     934 Draws,       0 Flashes
+D18:  0.0140 ROUND  --       0 Draws,    3685 Flashes
+D19:  0.0984 ROUND  --       0 Draws,     304 Flashes
+D20:  0.0787 ROUND  --       0 Draws,     320 Flashes
+D21:  0.0787 SQUARE --       0 Draws,      28 Flashes
+D22:  0.1378 ROUND  --       0 Draws,       6 Flashes
+D23:  0.0472 x 0.0590 OBLONG    -----       8 Flashes
+D24:  0.0472 x 0.0551 RECTANGLE -----       8 Flashes
+D25:  0.0500 ROUND  --       0 Draws,      45 Flashes
+D26:  0.0197 ROUND  --      10 Draws,       0 Flashes
+D27:  0.1063 ROUND  --       0 Draws,     100 Flashes
+D28:  0.0866 ROUND  --       0 Draws,     308 Flashes
+D29:  0.0866 SQUARE --       0 Draws,      28 Flashes
+D30:  0.1575 ROUND  --       0 Draws,       6 Flashes
+D31:  0.0827 ROUND  --       0 Draws,      12 Flashes
+D32:  0.0512 x 0.0590 OBLONG    -----      16 Flashes
+D33:  0.0512 x 0.0590 RECTANGLE -----       8 Flashes
+D34:  0.0750 ROUND  --       0 Draws,      90 Flashes
+D35:  0.0039 ROUND  --      51 Draws,       0 Flashes
+D36:  0.0472 x 0.0551 OBLONG    -----       8 Flashes
+D37:  0.0550 ROUND  --       0 Draws,      45 Flashes
+D38:  0.0984 ROUND  --       0 Draws,      50 Flashes
+D39:  0.0787 ROUND  --       0 Draws,     109 Flashes
+D40:  0.0787 SQUARE --       0 Draws,      14 Flashes
+D41:  0.1378 ROUND  --       0 Draws,       3 Flashes
+D42:  0.0866 ROUND  --       0 Draws,     102 Flashes
+D43:  0.0472 x 0.0551 OBLONG    -----       8 Flashes
+D44:  0.0472 x 0.0551 RECTANGLE -----       4 Flashes
+D45:  0.0550 ROUND  --       0 Draws,      45 Flashes
+D46:  0.0080 ROUND  --    1060 Draws,       0 Flashes
+D47:  0.0079 ROUND  --    1556 Draws,       0 Flashes
+D48:  0.0100 ROUND  --    2688 Draws,       0 Flashes
+D49:  0.0010 ROUND  --       1 Draws,       0 Flashes
+D50:  0.0394 ROUND  --       0 Draws,      42 Flashes
+D51:  0.0787 ROUND  --       0 Draws,      97 Flashes
+D52:  0.0787 SQUARE --       0 Draws,      14 Flashes
+D53:  0.0472 x 0.0551 OBLONG    -----       8 Flashes
+D54:  0.0472 x 0.0551 RECTANGLE -----       4 Flashes
+D55:  0.0280 ROUND  --       0 Draws,      45 Flashes
+---------------------------------------------------------
+ 46 D-Codes      -----    6300 Draws,    5905 Flashes
+
+
+No warnings or errors.

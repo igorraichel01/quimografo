@@ -1,0 +1,120 @@
+AutoECO Report
+FILE-A: C:\ORCAD\ORCAD_10.3\TOOLS\LAYOUT_PLUS\DATA\DEFAULT.TCH
+FILE-B: O:\PROJETOS\CL\CL035\CL035_01_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_01_01.MNL
+If "*EOF*" immediately follows, no changes were made
+Adding package RESISTOR
+Adding package CRYSTAL
+Adding package LM7805
+Adding package BC547
+Adding package CAP_NP
+Adding package CON10A
+Adding package CAP
+Adding package DIODE
+Adding package INDUCTOR
+Adding package PIC18F4610I_P
+Adding package CON9
+Adding component R3
+Found footprint AX/.400X.100/.031 from PRT file for part RESISTOR, comp R3
+Adding component Y1
+Found footprint JUMPER_2_5MM_011 from PRT file for part CRYSTAL, comp Y1
+Adding component U2
+Found footprint TO218AC from PRT file for part LM7805, comp U2
+Adding component R20
+Adding component Q4
+Adding component R4
+Adding component R14
+Adding component C9
+Found footprint RAD/.400X.150/LS.200/.031 from PRT file for part CAP_NP, comp C9
+Adding component CON4
+Found footprint BLKCON.100/VH/TM2OE/W.200/10_02 from PRT file for part CON10A, comp CON4
+Adding component R5
+Adding component R15
+Adding component C2
+Found footprint CYL/D.300/LS.100/.031 from PRT file for part CAP, comp C2
+Adding component Q5
+Adding component Q2
+Adding component R6
+Adding component D1
+Found footprint AX/.300X.100/.028 from PRT file for part DIODE, comp D1
+Adding component C5
+Adding component R16
+Adding component R10
+Adding component C8
+Adding component R7
+Adding component D2
+Adding component L1
+Found footprint RESISTOR_1_8W from PRT file for part INDUCTOR, comp L1
+Adding component R17
+Adding component R11
+Adding component D3
+Adding component C3
+Adding component Q6
+Adding component D4
+Adding component Q3
+Adding component C4
+Adding component U1
+Found footprint DIP.100/40/W.600/L2.025 from PRT file for part PIC18F4610I_P, comp U1
+Adding component R18
+Adding component CON1
+Found footprint PS2_PLACA_CABO_2 from PRT file for part CON9, comp CON1
+Adding component R12
+Adding component R8
+Adding component C7
+Adding component R2
+Adding component C6
+Adding component R9
+Adding component CON2
+Adding component R19
+Adding component R13
+Adding component R1
+Adding component C1
+Adding net PWM_OUT
+Adding net PV
+Adding net N04254
+Adding net N178477
+Adding net N178467
+Adding net N178555
+Adding net LED_TEC_X5
+Adding net N178233
+Adding net LED_TEC_RESET
+Adding net LED_TEC_ON
+Adding net N178311
+Adding net N178545
+Adding net LED_TEC_X50
+Adding net N178259
+Adding net LED_TEC_X10
+Adding net N178415
+Adding net N178321
+Adding net LED_TEC_X1
+Adding net N178389
+Adding net C2
+Adding net C1
+Adding net C0
+Adding net C3
+Adding net +V
+Adding net RELE
+Adding net N207170
+Adding net PIN_C3
+Adding net PIN_C2
+Adding net PIN_C1
+Adding net PIN_C0
+Adding net RD0
+Adding net RD1
+Adding net N172869
+Adding net GND
+Adding net L1
+Adding net +5V_INT
+Adding net +5V
+Adding net LED_X50
+Adding net L0
+Adding net LED_X1
+Adding net LED_X10
+Adding net LED_RESET
+Adding net LED_X5
+Adding net L3
+Adding net L2
+Adding net N03380
+Adding net N03392
+Deleting net DEFAULT
+*EOF*
+No errors found

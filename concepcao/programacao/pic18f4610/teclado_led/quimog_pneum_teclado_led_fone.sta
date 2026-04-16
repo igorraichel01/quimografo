@@ -1,0 +1,44 @@
+
+ROM used: 368 (1%)
+          368 (1%) including unused fragments
+
+          1 Average locations per line
+          5 Average locations per statement
+
+RAM used: 42 (1%) at main() level
+          43 (1%) worst case
+
+Stack used: 1 worst case (out of 31 total available)
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+  292    76 100  O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c
+  429     0   0  C:\PROGRA~2\PICC\devices\18F4610.h
+----- -----
+  721    76 Total
+
+Page ROM  %  RAM   Vol Diff  Functions:
+---- --- --- ---   --- ----  ----------
+0     40   5   1             @delay_ms1
+0    128  17   1   771  3.9  escreve_display
+0    196  27   1  1059  4.9  MAIN
+
+Program metrics:
+    Functions               2
+    Statements              76
+    Comments                237
+    Volume (V)              2125
+    Difficilty (D)          8.6
+    Effort to implement (E) 18374
+    Time to implement (T)   17 minutes
+    Est Delivered Bugs (B)  0
+    Cyclomatic Complexity   10
+    Maintainability (MI)    29
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-0FFFE   364  65168  
+
+
+

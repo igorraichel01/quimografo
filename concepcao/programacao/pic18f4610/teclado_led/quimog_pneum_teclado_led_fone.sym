@@ -1,0 +1,69 @@
+000     @SCRATCH
+001     @SCRATCH
+001     _RETURN_
+002     @SCRATCH
+003     @SCRATCH
+004     @SCRATCH
+005.0   posicao_equipamento
+006-007 auxiliar
+008-009 intermediario
+00A     valor_adc
+00B     posicao_ganho
+00C     valor_coluna_0
+00D     valor_coluna_1
+00E     valor_coluna_2
+00F     valor_tecla_equipamento
+010     valor_tecla_reset
+011-014 sinal_atual
+015-018 sinal_anterior
+019-01A erro_atual
+01B-01C erro_anterior
+01D-01E parcela_a
+01F-020 parcela_b
+021-022 parcela_c
+023-024 parcela_d
+025-026 sinal_saida
+027-028 sensor
+029     escreve_display.valor_ganho
+029     MAIN.@SCRATCH
+02A     @delay_ms1.P1
+F83     PSP_DATA
+FB4.6   C1OUT
+FB4.7   C2OUT
+FBB     CCP_2_LOW
+FBB-FBC CCP_2
+FBC     CCP_2_HIGH
+FBE-FBF CCP_1
+FBE     CCP_1_LOW
+FBF     CCP_1_HIGH
+FE9-FEA @READ_PROGRAM_MEMORY.P1
+FF6-FF8 @READ_PROGRAM_MEMORY.P1
+
+0084  @delay_ms1
+0004  escreve_display
+00AC  MAIN
+00AC  @cinit
+
+Project Files:
+    O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.c
+    C:\PROGRA~2\PICC\devices\18F4610.h
+
+Units:
+    quimog_pneum_teclado_led_fone.c (main)
+
+Compiler Settings:
+    Processor:      PIC18F4610
+    Pointer Size:   16
+    ADC Range:      0-1023
+    Opt Level:      0
+    Short,Int,Long: 1,8,16
+
+Output Files:
+    Errors:      O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.err
+    Ext Symbols: O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.esym
+    INHX32:\      quimog_pneum_teclado_led_fone.hex
+    Symbols:\     quimog_pneum_teclado_led_fone.sym
+    List:\        quimog_pneum_teclado_led_fone.lst
+    Debug/COFF:\  quimog_pneum_teclado_led_fone.cof
+    Call Tree:   O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.tre
+    Statistics:  O:\projetos\cl\cl035\concepcao\programacao\pic18f4610\teclado_led\quimog_pneum_teclado_led_fone.sta

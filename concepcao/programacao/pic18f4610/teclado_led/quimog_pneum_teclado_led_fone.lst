@@ -1,0 +1,498 @@
+CCS PCH C Compiler, Version 4.030, 37982               22-fev-12 08:46
+
+               Filename: quimog_pneum_teclado_led_fone.lst
+
+               ROM used: 368 bytes (1%)
+                         Largest free fragment is 65168
+               RAM used: 42 (1%) at main() level
+                         43 (1%) worst case
+               Stack:    1 locations
+
+*
+00000:  GOTO   00AC
+.................... /* 
+.................... ////////////////////////////////////////////////////////////////////////// 
+.................... INTERFACE QUIMOGRAFO/PENUMOGRAFO CIDEPELAB - CL035 -  
+....................  
+.................... Versão do software: 1.0 
+.................... 09/02/2012 
+....................  
+.................... Autor: FAB 
+.................... Descricao: Teste do teclado e LEDs 
+....................  
+.................... ////////////////////////////////////////////////////////////////////////// 
+.................... */ 
+....................  
+.................... #include <18F4610.h> 
+.................... //////// Standard Header file for the PIC18F4610 device //////////////// 
+.................... #device PIC18F4610 
+.................... #list 
+....................  
+.................... #DEVICE adc=10					//Define que o PIC usura um AD de 10 bits 
+....................  
+.................... #use delay(clock=20000000) 
+*
+00084:  CLRF   FEA
+00086:  MOVLW  2A
+00088:  MOVWF  FE9
+0008A:  MOVF   FEF,W
+0008C:  BZ    00A8
+0008E:  MOVLW  06
+00090:  MOVWF  01
+00092:  CLRF   00
+00094:  DECFSZ 00,F
+00096:  BRA    0094
+00098:  DECFSZ 01,F
+0009A:  BRA    0092
+0009C:  MOVLW  7B
+0009E:  MOVWF  00
+000A0:  DECFSZ 00,F
+000A2:  BRA    00A0
+000A4:  DECFSZ FEF,F
+000A6:  BRA    008E
+000A8:  GOTO   0164 (RETURN)
+....................  
+.................... //#fuses HS 
+....................  
+.................... #FUSES NOWDT                    //No Watch Dog Timer 
+.................... #FUSES HS                       //20MHz 
+.................... #FUSES NOPUT                    //No Power Up Timer 
+....................                    
+....................  
+.................... #FUSES NOWRT, NODEBUG 
+.................... #FUSES PROTECT, NOLVP 
+.................... #FUSES CPB						//Protege o codigo de leituras 
+....................  
+.................... //################################################################## 
+.................... //################################################################## 
+....................  
+.................... #define kp 2					//Define a kp como uma constante de valor 1 
+.................... #define ki 2					//Define a ki como uma constante de valor 1 
+.................... #define t 1						//Define o t como uma constante de valor 1 
+....................  
+.................... #define led_x1 pin_d2			//LED do ganho 1 
+.................... #define led_x5 pin_d3			//LED do ganho 5 
+.................... #define led_x10 pin_d4			//LED do ganho 10 
+.................... #define led_x50 pin_d5			//LED do ganho 50 
+....................  
+.................... #define led_reset pin_d6		//LED de indicativo para zerar (colocar no nivel 1V) 
+.................... #define rele pin_d7				//RELE para chaveamento e tambem sinal para LED P/Q 
+....................  
+.................... #define l0 pin_b0				//Linha 0 (ou 1) do teclado 
+....................  
+.................... #define c0 pin_b4				//Coluna 0 - Tecla Ganho 
+.................... #define c1 pin_b5				//Coluna 1 - Tecla Equipamento 
+.................... #define c2 pin_b6				//Coluna 2 - Tecla Reset 
+....................  
+.................... //################################################################## 
+.................... //################################################################## 
+....................  
+.................... boolean		posicao_equipamento;	//Armazena o estado de qual equipamento P ou Q 
+....................  
+.................... long int	auxiliar;				//Utilizado para auxiliar em calculos, contagens, etc 
+.................... long int	intermediario;			//Utilizado para intermediar o valor float para o PWM 
+.................... int			valor_adc;				//Recebe o valor da conversão do AD 
+.................... int			posicao_ganho;			//Armazena a posicao do ganho 
+.................... int			valor_coluna_0; 
+.................... int			valor_coluna_1; 
+.................... int			valor_coluna_2; 
+.................... int			valor_tecla_equipamento; 
+.................... int			valor_tecla_reset; 
+....................  
+.................... float sinal_atual;					//Recebe o valor atual do sinal 
+.................... float sinal_anterior;		//Recebe o valor anterior do sinal 
+.................... signed long int erro_atual;			//Recebe o erro atual = (sinal_atual - valor_equivalente_1V) 
+.................... signed long int erro_anterior;		//Recebe o erro anteior = (sinal_anterior - valor_equivalente_1V) 
+....................  
+.................... signed long int parcela_a;			//Parcela referente ao kpe(n) - kp x erro_atual 
+.................... signed long int parcela_b; 
+.................... signed long int parcela_c; 
+.................... signed long int parcela_d; 
+....................  
+.................... signed long int sinal_saida;		//Valor que deve ser colocado na saida para reduzir para 1V 
+.................... 									//=51 em 8 bits 
+....................  
+.................... signed long int sensor;				//Sinal do sensor 
+....................  
+....................  
+.................... //################################################################## 
+.................... //################################################################## 
+.................... void escreve_display(int valor_ganho) 
+.................... { 
+....................  
+.................... 	switch(valor_ganho) 
+.................... 	{ 
+*
+00004:  MOVF   29,W
+00006:  XORLW  00
+00008:  BZ    0018
+0000A:  XORLW  01
+0000C:  BZ    0032
+0000E:  XORLW  03
+00010:  BZ    004C
+00012:  XORLW  01
+00014:  BZ    0066
+00016:  BRA    0080
+.................... 		case 0: 
+.................... 				output_high(led_x1); 
+00018:  BCF    F95.2
+0001A:  BSF    F8C.2
+.................... 				output_low(led_x5); 
+0001C:  BCF    F95.3
+0001E:  BCF    F8C.3
+.................... 				output_low(led_x10); 
+00020:  BCF    F95.4
+00022:  BCF    F8C.4
+.................... 				output_low(led_x50); 
+00024:  BCF    F95.5
+00026:  BCF    F8C.5
+....................  
+.................... 				output_low(pin_d0);	//00 - Acionamento da chave analogica 
+00028:  BCF    F95.0
+0002A:  BCF    F8C.0
+.................... 				output_low(pin_d1); 
+0002C:  BCF    F95.1
+0002E:  BCF    F8C.1
+.................... 				break; 
+00030:  BRA    0082
+....................  
+.................... 		case 1: 
+.................... 				output_low(led_x1); 
+00032:  BCF    F95.2
+00034:  BCF    F8C.2
+.................... 				output_high(led_x5); 
+00036:  BCF    F95.3
+00038:  BSF    F8C.3
+.................... 				output_low(led_x10); 
+0003A:  BCF    F95.4
+0003C:  BCF    F8C.4
+.................... 				output_low(led_x50); 
+0003E:  BCF    F95.5
+00040:  BCF    F8C.5
+....................  
+.................... 				output_high(pin_d0);	//01 - Acionamento da chave analogica 
+00042:  BCF    F95.0
+00044:  BSF    F8C.0
+.................... 				output_low(pin_d1); 
+00046:  BCF    F95.1
+00048:  BCF    F8C.1
+.................... 				break; 
+0004A:  BRA    0082
+....................  
+.................... 		case 2: 
+.................... 				output_low(led_x1); 
+0004C:  BCF    F95.2
+0004E:  BCF    F8C.2
+.................... 				output_low(led_x5); 
+00050:  BCF    F95.3
+00052:  BCF    F8C.3
+.................... 				output_high(led_x10); 
+00054:  BCF    F95.4
+00056:  BSF    F8C.4
+.................... 				output_low(led_x50); 
+00058:  BCF    F95.5
+0005A:  BCF    F8C.5
+....................  
+.................... 				output_low(pin_d0);	//10 - Acionamento da chave analogica 
+0005C:  BCF    F95.0
+0005E:  BCF    F8C.0
+.................... 				output_high(pin_d1); 
+00060:  BCF    F95.1
+00062:  BSF    F8C.1
+.................... 				break; 
+00064:  BRA    0082
+....................  
+.................... 		case 3: 
+.................... 				output_low(led_x1); 
+00066:  BCF    F95.2
+00068:  BCF    F8C.2
+.................... 				output_low(led_x5); 
+0006A:  BCF    F95.3
+0006C:  BCF    F8C.3
+.................... 				output_low(led_x10); 
+0006E:  BCF    F95.4
+00070:  BCF    F8C.4
+.................... 				output_high(led_x50); 
+00072:  BCF    F95.5
+00074:  BSF    F8C.5
+....................  
+.................... 				output_high(pin_d0);	//11 - Acionamento da chave analogica 
+00076:  BCF    F95.0
+00078:  BSF    F8C.0
+.................... 				output_high(pin_d1); 
+0007A:  BCF    F95.1
+0007C:  BSF    F8C.1
+.................... 				break; 
+0007E:  BRA    0082
+....................  
+.................... 		default: 
+.................... 				break; 
+00080:  BRA    0082
+....................  
+.................... 	} 
+.................... } 
+00082:  RETLW  00
+....................  
+.................... //################################################################## 
+.................... //################################################################## 
+....................  
+.................... void main() 
+.................... { 
+*
+000AC:  CLRF   FF8
+000AE:  BCF    FD0.7
+000B0:  CLRF   FEA
+000B2:  CLRF   FE9
+000B4:  MOVF   FC1,W
+000B6:  ANDLW  C0
+000B8:  IORLW  0F
+000BA:  MOVWF  FC1
+000BC:  MOVLW  07
+000BE:  MOVWF  FB4
+....................  
+.................... 	set_tris_b(0xf0);							//Porto B de B0 a B3 = saidas para linhas 
+000C0:  MOVLW  F0
+000C2:  MOVWF  F93
+.................... 												//do teclado 
+.................... 												//Porto B de B4 a B7 = entradas para colunas 
+.................... 												//do teclado 
+.................... 	set_tris_a(0xff);							//Define todo o porto_A como entrada 
+000C4:  MOVLW  FF
+000C6:  MOVWF  F92
+.................... 	set_tris_c(0x00);							//Define todo o porto_C como saida 
+000C8:  MOVLW  00
+000CA:  MOVWF  F94
+.................... 	set_tris_d(0x00);							//Define todo o porto_D como saida 
+000CC:  MOVWF  F95
+....................  
+.................... 	posicao_ganho = 0;							//Inicializa ganho na posicao x1 = 0 
+000CE:  CLRF   0B
+.................... 	posicao_equipamento = 0; 
+000D0:  BCF    05.0
+....................  
+.................... 	output_low(l0);								//Ativa a linha 0 
+000D2:  BCF    F93.0
+000D4:  BCF    F8A.0
+.................... 	output_low(rele);							//Inicia saida rele com valor 0 
+000D6:  BCF    F95.7
+000D8:  BCF    F8C.7
+.................... 	output_low(led_reset); 
+000DA:  BCF    F95.6
+000DC:  BCF    F8C.6
+....................  
+.................... 	escreve_display(posicao_ganho); 
+000DE:  MOVFF  0B,29
+000E2:  RCALL  0004
+....................   
+.................... /* 
+.................... 	erro_anterior = 0;							//Inicaliza o erro anterior com 0 
+....................  
+.................... 	set_timer2(T2_DIV_BY_1); 
+.................... 	setup_timer_2(T2_DIV_BY_1, 248, 1);		//Verificar como funciona esta programacao 
+....................  
+.................... 	setup_ccp1(CCP_PWM);						//Define a saida CPP1 como PWM 
+....................  
+.................... 	setup_adc_ports(0x00);						//Todas as entradas como analogicas 
+.................... 												//VREF- = VSS 
+.................... 												//VREF+ = VDD 
+....................  
+.................... 	set_adc_channel(0);							//Define o canal AN0 
+.................... 		 
+.................... 	setup_adc(ADC_CLOCK_DIV_4 | ADC_TAD_MUL_0);// 
+....................  
+.................... 	delay_us(100); 
+....................  
+.................... 	set_pwm1_duty(0);							//Forca um valor de saida para 0 
+.................... 	sinal_anterior = 0; 
+.................... 	erro_anterior = 200;						//Inicia o erro aterior como 1V = 200 
+....................  
+.................... 	sinal_saida = READ_ADC(); 
+.................... 	erro_atual = 200 - sinal_saida; 
+....................  
+.................... //	set_pwm1_duty(200);							// 
+.................... 	auxiliar = 0;								//Variavel auxiliar utilizada para determinar 
+.................... 												//o numero limite de interecoes 
+....................  
+.................... 	//while(((erro_atual >=0) || (erro_atual <= 0)) && (auxiliar <= 500)) 
+.................... 	while(auxiliar <= 2000) 
+.................... 	{ 
+....................  
+.................... 		//u(n) = kp[e(n)] + ki[e(n)] - kp[e(n-1)] + u(n-1) 
+....................  
+.................... 		sinal_atual = erro_atual + erro_atual; 
+.................... 		sinal_atual = sinal_atual - erro_anterior; 
+.................... 		sinal_atual = sinal_atual / 500; 
+.................... 		sinal_atual = sinal_atual + sinal_anterior; 
+.................... 		 
+.................... 		erro_anterior = erro_atual; 
+.................... 		sinal_anterior = sinal_atual; 
+....................  
+.................... 		sinal_atual = sinal_atual + 500;	//Ajustar para deslocar 
+....................  
+.................... 		if(sinal_atual > 999) 
+.................... 		{ 
+.................... 			sinal_atual = 999;				//Indicando a saturacao superior; 
+.................... 		} 
+....................  
+.................... 		if(sinal_atual < 0) 
+.................... 		{ 
+.................... 			sinal_atual = 0;				//Indicando a saturacao inferior; 
+.................... 		} 
+....................  
+.................... 		intermediario = sinal_atual; 
+....................  
+.................... 		set_pwm1_duty(intermediario); 
+....................  
+.................... 		sinal_saida = READ_ADC();						//Le o canal AN0 do AD 
+....................  
+.................... 		erro_atual = 200 - sinal_saida; 
+....................  
+.................... 		auxiliar++; 
+....................  
+.................... 		delay_us(200); 
+....................  
+.................... 	} 
+....................  
+.................... */ 
+....................  
+....................  
+.................... 	while(1) 
+.................... 	{ 
+.................... 		valor_coluna_0 = input(c0);					//Efetua a leitura do teclado 
+000E4:  BSF    F93.4
+000E6:  CLRF   0C
+000E8:  BTFSC  F81.4
+000EA:  INCF   0C,F
+.................... 		valor_coluna_1 = input(c1);					//Efetua a leitura do teclado 
+000EC:  BSF    F93.5
+000EE:  CLRF   0D
+000F0:  BTFSC  F81.5
+000F2:  INCF   0D,F
+.................... 		valor_coluna_2 = input(c2);					//Efetua a leitura do teclado 
+000F4:  BSF    F93.6
+000F6:  CLRF   0E
+000F8:  BTFSC  F81.6
+000FA:  INCF   0E,F
+.................... 	 
+.................... 		if(!valor_coluna_0)							//Leitura da coluna 0 
+000FC:  MOVF   0C,F
+000FE:  BNZ   0120
+.................... 		{ 
+.................... 			while(!valor_coluna_0) 
+.................... 			{		 
+00100:  MOVF   0C,F
+00102:  BNZ   010E
+.................... 				valor_coluna_0 = input(c0);					//Efetua a leitura do teclado 
+00104:  BSF    F93.4
+00106:  CLRF   0C
+00108:  BTFSC  F81.4
+0010A:  INCF   0C,F
+.................... 			} 
+0010C:  BRA    0100
+.................... 			if(posicao_ganho < 3) 
+0010E:  MOVF   0B,W
+00110:  SUBLW  02
+00112:  BNC   0118
+.................... 			{ 
+.................... 				posicao_ganho++;							// 
+00114:  INCF   0B,F
+.................... 			} 
+.................... 			else 
+00116:  BRA    011A
+.................... 			{ 
+.................... 				posicao_ganho = 0;							// 
+00118:  CLRF   0B
+.................... 			} 
+.................... 			escreve_display(posicao_ganho); 
+0011A:  MOVFF  0B,29
+0011E:  RCALL  0004
+.................... 		} 
+....................  
+.................... 		if(!valor_coluna_1)							//Leitura da coluna 1 - Tecla Equipamento 
+00120:  MOVF   0D,F
+00122:  BNZ   0144
+.................... 		{ 
+.................... 			while(!valor_coluna_1) 
+.................... 			{		 
+00124:  MOVF   0D,F
+00126:  BNZ   0132
+.................... 				valor_coluna_1 = input(c1);					//Efetua a leitura do teclado 
+00128:  BSF    F93.5
+0012A:  CLRF   0D
+0012C:  BTFSC  F81.5
+0012E:  INCF   0D,F
+.................... 			} 
+00130:  BRA    0124
+.................... 			if(!posicao_equipamento) 
+00132:  BTFSC  05.0
+00134:  BRA    013E
+.................... 			{ 
+.................... 				output_high(rele); 
+00136:  BCF    F95.7
+00138:  BSF    F8C.7
+.................... 				posicao_equipamento = !posicao_equipamento; 
+0013A:  BTG    05.0
+.................... 			} 
+.................... 			else 
+0013C:  BRA    0144
+.................... 			{ 
+.................... 				output_low(rele); 
+0013E:  BCF    F95.7
+00140:  BCF    F8C.7
+.................... 				posicao_equipamento = !posicao_equipamento; 
+00142:  BTG    05.0
+.................... 			} 
+.................... 			 
+.................... 		} 
+....................  
+....................  
+.................... 		if(!valor_coluna_2)							//Leitura da coluna 2 - Tecla Reset 
+00144:  MOVF   0E,F
+00146:  BNZ   016C
+.................... 		{ 
+.................... 			while(!valor_coluna_2) 
+.................... 			{		 
+00148:  MOVF   0E,F
+0014A:  BNZ   0156
+.................... 				valor_coluna_2 = input(c2);					//Efetua a leitura do teclado 
+0014C:  BSF    F93.6
+0014E:  CLRF   0E
+00150:  BTFSC  F81.6
+00152:  INCF   0E,F
+.................... 			} 
+00154:  BRA    0148
+.................... 			output_high(led_reset); 
+00156:  BCF    F95.6
+00158:  BSF    F8C.6
+.................... 			delay_ms(500); 
+0015A:  MOVLW  02
+0015C:  MOVWF  29
+0015E:  MOVLW  FA
+00160:  MOVWF  2A
+00162:  BRA    0084
+00164:  DECFSZ 29,F
+00166:  BRA    015E
+.................... 			output_low(led_reset); 
+00168:  BCF    F95.6
+0016A:  BCF    F8C.6
+.................... 		} 
+....................  
+....................  
+....................  
+....................  
+....................  
+.................... 	} 
+0016C:  BRA    00E4
+....................  
+....................  
+.................... } 
+0016E:  SLEEP 
+
+Configuration Fuses:
+   Word  1: 0200   HS NOIESO NOFCMEN RESERVED
+   Word  2: 1E1F   BROWNOUT NOWDT BORV25 NOPUT WDT32768
+   Word  3: 8300   PBADEN CCP2C1 NOLPT1OSC MCLR RESERVED
+   Word  4: 0081   STVREN NODEBUG NOLVP NOXINST RESERVED
+   Word  5: 0000   PROTECT CPB
+   Word  6: 600F   NOWRT NOWRTC NOWRTB
+   Word  7: 400F   NOEBTR NOEBTRB

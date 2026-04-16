@@ -1,0 +1,13 @@
+AutoECO Report
+FILE-A: O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+FILE-B: O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01.MNL
+If "*EOF*" immediately follows, no changes were made
+Deleting CON2.4 from net PNEUMOGRAFO
+Deleting CON2.5 from net +5V
+Deleting CON2.2 from net GND
+Deleting CON2.6 from net GND
+Deleting CON2.1 from net +S
+Deleting CON2.3 from net -S
+Deleting component CON2
+*EOF*
+No errors found

@@ -1,0 +1,23 @@
+\t (00:00:09) allegro 16.3 p006 (v16-3-85F) i86
+\t (00:00:09) 
+
+\t (00:00:11) Starting new drawing...
+\i (00:00:11) trapsize 1007
+\i (00:00:11) trapsize 977
+\i (00:00:11) trapsize 964
+\i (00:00:11) trapsize 814
+\i (00:00:11) trapsize 1731
+\i (00:00:12) generaledit 
+\i (00:15:46) new 
+\i (00:18:08) newdrawfillin "menu_cancel"
+\i (00:18:08) generaledit 
+\i (00:18:40) capture image 
+\i (00:19:11) file_property 
+\i (00:19:13) setwindow form.fileprop
+\i (00:19:13) FORM fileprop cancel  
+\i (00:19:14) setwindow pcb
+\i (00:19:14) generaledit 
+\i (00:19:16) new 
+\i (00:19:30) newdrawfillin "menu_cancel"
+\i (00:19:30) generaledit 
+\i (00:19:31) exit 

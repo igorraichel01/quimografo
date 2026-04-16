@@ -1,0 +1,444 @@
+d G "PIN_A0" 1 24 "31744"
+d G "PIN_A1" 1 25 "31745"
+d G "PIN_A2" 1 26 "31746"
+d G "PIN_A3" 1 27 "31747"
+d G "PIN_A4" 1 28 "31748"
+d G "PIN_A5" 1 29 "31749"
+d G "PIN_A6" 1 30 "31750"
+d G "PIN_A7" 1 31 "31751"
+d G "PIN_B0" 1 33 "31752"
+d G "PIN_B1" 1 34 "31753"
+d G "PIN_B2" 1 35 "31754"
+d G "PIN_B3" 1 36 "31755"
+d G "PIN_B4" 1 37 "31756"
+d G "PIN_B5" 1 38 "31757"
+d G "PIN_B6" 1 39 "31758"
+d G "PIN_B7" 1 40 "31759"
+d G "PIN_C0" 1 42 "31760"
+d G "PIN_C1" 1 43 "31761"
+d G "PIN_C2" 1 44 "31762"
+d G "PIN_C3" 1 45 "31763"
+d G "PIN_C4" 1 46 "31764"
+d G "PIN_C5" 1 47 "31765"
+d G "PIN_C6" 1 48 "31766"
+d G "PIN_C7" 1 49 "31767"
+d G "PIN_D0" 1 51 "31768"
+d G "PIN_D1" 1 52 "31769"
+d G "PIN_D2" 1 53 "31770"
+d G "PIN_D3" 1 54 "31771"
+d G "PIN_D4" 1 55 "31772"
+d G "PIN_D5" 1 56 "31773"
+d G "PIN_D6" 1 57 "31774"
+d G "PIN_D7" 1 58 "31775"
+d G "PIN_E0" 1 60 "31776"
+d G "PIN_E1" 1 61 "31777"
+d G "PIN_E2" 1 62 "31778"
+d G "PIN_E3" 1 63 "31779"
+d G "FALSE" 1 66 "0"
+d G "TRUE" 1 67 "1"
+d G "BYTE" 1 69 "int"
+d G "BOOLEAN" 1 70 "short int"
+d G "getc" 1 72 "getch"
+d G "fgetc" 1 73 "getch"
+d G "getchar" 1 74 "getch"
+d G "putc" 1 75 "putchar"
+d G "fputc" 1 76 "putchar"
+d G "fgets" 1 77 "gets"
+d G "fputs" 1 78 "puts"
+d G "WDT_TIMEOUT" 1 84 "7"
+d G "MCLR_FROM_SLEEP" 1 85 "11"
+d G "MCLR_FROM_RUN" 1 86 "15"
+d G "NORMAL_POWER_UP" 1 87 "12"
+d G "BROWNOUT_RESTART" 1 88 "14"
+d G "WDT_FROM_SLEEP" 1 89 "3"
+d G "RESET_INSTRUCTION" 1 90 "0"
+d G "RTCC_INTERNAL" 1 97 "0"
+d G "RTCC_EXT_L_TO_H" 1 98 "32"
+d G "RTCC_EXT_H_TO_L" 1 99 "48"
+d G "RTCC_DIV_1" 1 101 "8"
+d G "RTCC_DIV_2" 1 102 "0"
+d G "RTCC_DIV_4" 1 103 "1"
+d G "RTCC_DIV_8" 1 104 "2"
+d G "RTCC_DIV_16" 1 105 "3"
+d G "RTCC_DIV_32" 1 106 "4"
+d G "RTCC_DIV_64" 1 107 "5"
+d G "RTCC_DIV_128" 1 108 "6"
+d G "RTCC_DIV_256" 1 109 "7"
+d G "RTCC_OFF" 1 111 "0x80"
+d G "RTCC_8_BIT" 1 113 "0x40"
+d G "WDT_ON" 1 123 "0x100"
+d G "WDT_OFF" 1 124 "0"
+d G "T1_DISABLED" 1 130 "0"
+d G "T1_INTERNAL" 1 131 "0x85"
+d G "T1_EXTERNAL" 1 132 "0x87"
+d G "T1_EXTERNAL_SYNC" 1 133 "0x83"
+d G "T1_CLK_OUT" 1 135 "8"
+d G "T1_DIV_BY_1" 1 137 "0"
+d G "T1_DIV_BY_2" 1 138 "0x10"
+d G "T1_DIV_BY_4" 1 139 "0x20"
+d G "T1_DIV_BY_8" 1 140 "0x30"
+d G "T2_DISABLED" 1 145 "0"
+d G "T2_DIV_BY_1" 1 146 "4"
+d G "T2_DIV_BY_4" 1 147 "5"
+d G "T2_DIV_BY_16" 1 148 "6"
+d G "T3_DISABLED" 1 154 "0"
+d G "T3_INTERNAL" 1 155 "0x85"
+d G "T3_EXTERNAL" 1 156 "0x87"
+d G "T3_EXTERNAL_SYNC" 1 157 "0x83"
+d G "T3_DIV_BY_1" 1 159 "0"
+d G "T3_DIV_BY_2" 1 160 "0x10"
+d G "T3_DIV_BY_4" 1 161 "0x20"
+d G "T3_DIV_BY_8" 1 162 "0x30"
+d G "CCP_OFF" 1 168 "0"
+d G "CCP_CAPTURE_FE" 1 169 "4"
+d G "CCP_CAPTURE_RE" 1 170 "5"
+d G "CCP_CAPTURE_DIV_4" 1 171 "6"
+d G "CCP_CAPTURE_DIV_16" 1 172 "7"
+d G "CCP_COMPARE_SET_ON_MATCH" 1 173 "8"
+d G "CCP_COMPARE_CLR_ON_MATCH" 1 174 "9"
+d G "CCP_COMPARE_INT" 1 175 "0xA"
+d G "CCP_COMPARE_INT_AND_TOGGLE" 1 176 "0x2"
+d G "CCP_COMPARE_RESET_TIMER" 1 177 "0xB"
+d G "CCP_PWM" 1 178 "0xC"
+d G "CCP_PWM_PLUS_1" 1 179 "0x1c"
+d G "CCP_PWM_PLUS_2" 1 180 "0x2c"
+d G "CCP_PWM_PLUS_3" 1 181 "0x3c"
+d G "CCP_USE_TIMER3" 1 182 "0x100"
+v G "CCP_1" 1 183 "int16"
+d G "CCP_PWM_H_H" 1 188 "0x0c"
+d G "CCP_PWM_H_L" 1 189 "0x0d"
+d G "CCP_PWM_L_H" 1 190 "0x0e"
+d G "CCP_PWM_L_L" 1 191 "0x0f"
+d G "CCP_PWM_FULL_BRIDGE" 1 193 "0x40"
+d G "CCP_PWM_FULL_BRIDGE_REV" 1 194 "0xC0"
+d G "CCP_PWM_HALF_BRIDGE" 1 195 "0x80"
+d G "CCP_SHUTDOWN_ON_COMP1" 1 197 "0x100000"
+d G "CCP_SHUTDOWN_ON_COMP2" 1 198 "0x200000"
+d G "CCP_SHUTDOWN_ON_COMP" 1 199 "0x300000"
+d G "CCP_SHUTDOWN_ON_INT0" 1 200 "0x400000"
+d G "CCP_SHUTDOWN_ON_COMP1_INT0" 1 201 "0x500000"
+d G "CCP_SHUTDOWN_ON_COMP2_INT0" 1 202 "0x600000"
+d G "CCP_SHUTDOWN_ON_COMP_INT0" 1 203 "0x700000"
+d G "CCP_SHUTDOWN_AC_L" 1 205 "0x000000"
+d G "CCP_SHUTDOWN_AC_H" 1 206 "0x040000"
+d G "CCP_SHUTDOWN_AC_F" 1 207 "0x080000"
+d G "CCP_SHUTDOWN_BD_L" 1 209 "0x000000"
+d G "CCP_SHUTDOWN_BD_H" 1 210 "0x010000"
+d G "CCP_SHUTDOWN_BD_F" 1 211 "0x020000"
+d G "CCP_SHUTDOWN_RESTART" 1 213 "0x80000000"
+v G "CCP_2" 1 215 "int16"
+d G "PSP_ENABLED" 1 224 "0x10"
+d G "PSP_DISABLED" 1 225 "0"
+d G "SPI_MASTER" 1 232 "0x20"
+d G "SPI_SLAVE" 1 233 "0x24"
+d G "SPI_L_TO_H" 1 234 "0"
+d G "SPI_H_TO_L" 1 235 "0x10"
+d G "SPI_CLK_DIV_4" 1 236 "0"
+d G "SPI_CLK_DIV_16" 1 237 "1"
+d G "SPI_CLK_DIV_64" 1 238 "2"
+d G "SPI_CLK_T2" 1 239 "3"
+d G "SPI_SS_DISABLED" 1 240 "1"
+d G "SPI_SAMPLE_AT_END" 1 242 "0x8000"
+d G "SPI_XMIT_L_TO_H" 1 243 "0x4000"
+d G "UART_ADDRESS" 1 249 "2"
+d G "UART_DATA" 1 250 "4"
+d G "UART_AUTODETECT" 1 251 "8"
+d G "UART_AUTODETECT_NOWAIT" 1 252 "9"
+d G "UART_WAKEUP_ON_RDA" 1 253 "10"
+d G "UART_SEND_BREAK" 1 254 "13"
+d G "A0_A3_A1_A3" 1 258 "0xfff04"
+d G "A0_A3_A1_A2_OUT_ON_A4_A5" 1 259 "0xfcf03"
+d G "A0_A3_A1_A3_OUT_ON_A4_A5" 1 260 "0xbcf05"
+d G "NC_NC_NC_NC" 1 261 "0x0ff07"
+d G "A0_A3_A1_A2" 1 262 "0xfff02"
+d G "A0_A3_NC_NC_OUT_ON_A4" 1 263 "0x9ef01"
+d G "A0_VR_A1_VR" 1 264 "0x3ff06"
+d G "A3_VR_A2_VR" 1 265 "0xcff0e"
+d G "CP1_INVERT" 1 266 "0x0000010"
+d G "CP2_INVERT" 1 267 "0x0000020"
+d G "VREF_LOW" 1 275 "0xa0"
+d G "VREF_HIGH" 1 276 "0x80"
+d G "VREF_F5" 1 278 "0x40"
+d G "VREF_COMP" 1 279 "0x10"
+d G "LVD_LVDIN" 1 284 "0x1F"
+d G "LVD_45" 1 285 "0x1E"
+d G "LVD_42" 1 286 "0x1D"
+d G "LVD_40" 1 287 "0x1C"
+d G "LVD_38" 1 288 "0x1B"
+d G "LVD_36" 1 289 "0x1A"
+d G "LVD_35" 1 290 "0x19"
+d G "LVD_33" 1 291 "0x18"
+d G "LVD_30" 1 292 "0x17"
+d G "LVD_28" 1 293 "0x16"
+d G "LVD_27" 1 294 "0x15"
+d G "LVD_25" 1 295 "0x14"
+d G "LVD_24" 1 296 "0x13"
+d G "LVD_23" 1 297 "0x12"
+d G "LVD_22" 1 298 "0x11"
+d G "LVD_21" 1 299 "0x10"
+d G "LVD_TRIGGER_BELOW" 1 301 "0"
+d G "LVD_TRIGGER_ABOVE" 1 302 "0x80"
+d G "OSC_31KHZ" 1 308 "0"
+d G "OSC_125KHZ" 1 309 "0x10"
+d G "OSC_250KHZ" 1 310 "0x20"
+d G "OSC_500KHZ" 1 311 "0x30"
+d G "OSC_1MHZ" 1 312 "0x40"
+d G "OSC_2MHZ" 1 313 "0x50"
+d G "OSC_4MHZ" 1 314 "0x60"
+d G "OSC_8MHZ" 1 315 "0x70"
+d G "OSC_16MHZ" 1 316 "0x4060"
+d G "OSC_32MHZ" 1 317 "0x4070"
+d G "OSC_TIMER1" 1 319 "1"
+d G "OSC_INTRC" 1 320 "2"
+d G "OSC_NORMAL" 1 321 "0"
+d G "OSC_IDLE_MODE" 1 323 "0x80"
+d G "OSC_31250" 1 324 "0x8000"
+d G "OSC_PLL_ON" 1 325 "0x4000"
+d G "OSC_PLL_OFF" 1 326 "0"
+d G "OSC_STATE_STABLE" 1 330 "4"
+d G "OSC_STATE_EXT_RUNNING" 1 331 "8"
+d G "ADC_OFF" 1 338 "0" "ADC Off"
+d G "ADC_CLOCK_DIV_2" 1 339 "0x100"
+d G "ADC_CLOCK_DIV_4" 1 340 "0x04"
+d G "ADC_CLOCK_DIV_8" 1 341 "0x01"
+d G "ADC_CLOCK_DIV_16" 1 342 "0x05"
+d G "ADC_CLOCK_DIV_32" 1 343 "0x02"
+d G "ADC_CLOCK_DIV_64" 1 344 "0x06"
+d G "ADC_CLOCK_INTERNAL" 1 345 "0x07" "Internal 2-6us"
+d G "ADC_TAD_MUL_0" 1 347 "0x00"
+d G "ADC_TAD_MUL_2" 1 348 "0x08"
+d G "ADC_TAD_MUL_4" 1 349 "0x10"
+d G "ADC_TAD_MUL_6" 1 350 "0x18"
+d G "ADC_TAD_MUL_8" 1 351 "0x20"
+d G "ADC_TAD_MUL_12" 1 352 "0x28"
+d G "ADC_TAD_MUL_16" 1 353 "0x30"
+d G "ADC_TAD_MUL_20" 1 354 "0x38"
+d G "NO_ANALOGS" 1 357 "0x0F" "None"
+d G "ALL_ANALOG" 1 358 "0x00" "A0 A1 A2 A3 A5 E0 E1 E2 B2 B3 B1 B4 B0"
+d G "AN0_TO_AN11" 1 359 "0x03" "A0 A1 A2 A3 A5 E0 E1 E2 B2 B3 B1 B4"
+d G "AN0_TO_AN10" 1 360 "0x04" "A0 A1 A2 A3 A5 E0 E1 E2 B2 B3 B1"
+d G "AN0_TO_AN9" 1 361 "0x05" "A0 A1 A2 A3 A5 E0 E1 E2 B2 B3"
+d G "AN0_TO_AN8" 1 362 "0x06" "A0 A1 A2 A3 A5 E0 E1 E2 B2"
+d G "AN0_TO_AN7" 1 363 "0x07" "A0 A1 A2 A3 A5 E0 E1 E2"
+d G "AN0_TO_AN6" 1 364 "0x08" "A0 A1 A2 A3 A5 E0 E1"
+d G "AN0_TO_AN5" 1 365 "0x09" "A0 A1 A2 A3 A5 E0"
+d G "AN0_TO_AN4" 1 366 "0x0A" "A0 A1 A2 A3 A5"
+d G "AN0_TO_AN3" 1 367 "0x0B" "A0 A1 A2 A3"
+d G "AN0_TO_AN2" 1 368 "0x0C" "A0 A1 A2"
+d G "AN0_TO_AN1" 1 369 "0x0D" "A0 A1"
+d G "AN0" 1 370 "0x0E" "A0"
+d G "AN0_TO_AN11_ANALOG" 1 371 "0x03" "!old only provided for compatibility"
+d G "AN0_TO_AN10_ANALOG" 1 372 "0x04" "!old only provided for compatibility"
+d G "AN0_TO_AN9_ANALOG" 1 373 "0x05" "!old only provided for compatibility"
+d G "AN0_TO_AN8_ANALOG" 1 374 "0x06" "!old only provided for compatibility"
+d G "AN0_TO_AN7_ANALOG" 1 375 "0x07" "!old only provided for compatibility"
+d G "AN0_TO_AN6_ANALOG" 1 376 "0x08" "!old only provided for compatibility"
+d G "AN0_TO_AN5_ANALOG" 1 377 "0x09" "!old only provided for compatibility"
+d G "AN0_TO_AN4_ANALOG" 1 378 "0x0A" "!old only provided for compatibility"
+d G "AN0_TO_AN3_ANALOG" 1 379 "0x0B" "!old only provided for compatibility"
+d G "AN0_TO_AN2_ANALOG" 1 380 "0x0C" "!old only provided for compatibility"
+d G "AN0_TO_AN1_ANALOG" 1 381 "0x0D" "!old only provided for compatibility"
+d G "AN0_ANALOG" 1 382 "0x0E" "!old only provided for compatibility"
+d G "VSS_VDD" 1 385 "0x00" "Range 0-Vdd"
+d G "VREF_VREF" 1 386 "0x30" "Range VrefL-VrefH"
+d G "VREF_VDD" 1 387 "0x20" "Range VrefL-Vdd"
+d G "VSS_VREF" 1 388 "0x10" "Range 0-VrefH"
+d G "ADC_START_AND_READ" 1 392 "7" "This is the default if nothing is specified"
+d G "ADC_START_ONLY" 1 393 "1"
+d G "ADC_READ_ONLY" 1 394 "6"
+d G "L_TO_H" 1 403 "0x40"
+d G "H_TO_L" 1 404 "0"
+d G "GLOBAL" 1 406 "0xF2C0"
+d G "INT_RTCC" 1 407 "0xF220"
+d G "INT_TIMER0" 1 408 "0xF220"
+d G "INT_TIMER1" 1 409 "0x9D01"
+d G "INT_TIMER2" 1 410 "0x9D02"
+d G "INT_TIMER3" 1 411 "0xA002"
+d G "INT_EXT" 1 412 "0xF210"
+d G "INT_EXT1" 1 413 "0xF008"
+d G "INT_EXT2" 1 414 "0xF010"
+d G "INT_RB" 1 415 "0xFFF208"
+d G "INT_PSP" 1 416 "0x9D80"
+d G "INT_AD" 1 417 "0x9D40"
+d G "INT_RDA" 1 418 "0x9D20"
+d G "INT_TBE" 1 419 "0x9D10"
+d G "INT_SSP" 1 420 "0x9D08"
+d G "INT_CCP1" 1 421 "0x9D04"
+d G "INT_CCP2" 1 422 "0xA001"
+d G "INT_BUSCOL" 1 423 "0xA008"
+d G "INT_LOWVOLT" 1 424 "0xA004"
+d G "INT_COMP" 1 425 "0xA040"
+d G "INT_OSCF" 1 426 "0xA080"
+D G "kp" 0 33 "2					" "Define a kp como uma constante de valor 1"
+D G "ki" 0 34 "2					" "Define a ki como uma constante de valor 1"
+D G "t" 0 35 "1						" "Define o t como uma constante de valor 1"
+D G "led_x1" 0 37 "pin_d2			" "LED do ganho 1"
+D G "led_x5" 0 38 "pin_d3			" "LED do ganho 5"
+D G "led_x10" 0 39 "pin_d4			" "LED do ganho 10"
+D G "led_x50" 0 40 "pin_d5			" "LED do ganho 50"
+D G "led_reset" 0 42 "pin_d6		" "LED de indicativo para zerar (colocar no nivel 1V)"
+D G "rele" 0 43 "pin_d7				" "RELE para chaveamento e tambem sinal para LED P/Q"
+D G "l0" 0 45 "pin_b0				" "Linha 0 (ou 1) do teclado"
+D G "c0" 0 47 "pin_b4				" "Coluna 0 - Tecla Ganho"
+D G "c1" 0 48 "pin_b5				" "Coluna 1 - Tecla Equipamento"
+D G "c2" 0 49 "pin_b6				" "Coluna 2 - Tecla Reset"
+V G "posicao_equipamento" 0 54 "int1" "Armazena o estado de qual equipamento P ou Q"
+V G "auxiliar" 0 56 "int16" "Utilizado para auxiliar em calculos, contagens, etc"
+V G "intermediario" 0 57 "int16" "Utilizado para intermediar o valor float para o PWM"
+V G "valor_adc" 0 58 "int8" "Recebe o valor da conversão do AD"
+V G "posicao_ganho" 0 59 "int8" "Armazena a posicao do ganho"
+V G "valor_coluna_0" 0 60 "int8"
+V G "valor_coluna_1" 0 61 "int8"
+V G "valor_coluna_2" 0 62 "int8"
+V G "valor_tecla_equipamento" 0 63 "int8"
+V G "valor_tecla_reset" 0 64 "int8"
+V G "sinal_atual" 0 66 "float" "Recebe o valor atual do sinal"
+V G "sinal_anterior" 0 67 "float" "Recebe o valor anterior do sinal"
+V G "erro_atual" 0 68 "sint16" "Recebe o erro atual = (sinal_atual - valor_equivalente_1V)"
+V G "erro_anterior" 0 69 "sint16" "Recebe o erro anteior = (sinal_anterior - valor_equivalente_1V)"
+V G "parcela_a" 0 71 "sint16" "Parcela referente ao kpe(n) - kp x erro_atual"
+V G "parcela_b" 0 72 "sint16"
+V G "parcela_c" 0 73 "sint16"
+V G "parcela_d" 0 74 "sint16"
+V G "sinal_saida" 0 76 "sint16" "Valor que deve ser colocado na saida para reduzir para 1V"
+V G "sensor" 0 79 "sint16" "Sinal do sensor"
+V L "valor_ganho" 0 84 "int8"
+F G "escreve_display" 0 85 "int8(int8 valor_ganho)"
+C L "escreve_display" 0 19 1 "FUNCTION"
+C L "escreve_display" 0 19 1 "FUNCTION"
+C L "escreve_display" 0 19 1 "FUNCTION"
+C L "escreve_display" 0 19 1 "FUNCTION"
+F G "MAIN" 0 139 "int8()"
+C L "MAIN" 0 19 4 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 38 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+C L "MAIN" 0 19 1 "FUNCTION"
+F B "output_high" 1 0
+F B "output_low" 1 0
+F B "input" 1 0
+F B "input_state" 1 0
+F B "output_float" 1 0
+F B "output_drive" 1 0
+F B "output_bit" 12 15
+F B "output_toggle" 1 0
+F B "output_a" 1 0
+F B "output_b" 1 0
+F B "output_c" 1 0
+F B "output_d" 1 0
+F B "output_e" 1 0
+F B "input_a" 0 0
+F B "input_b" 0 0
+F B "input_c" 0 0
+F B "input_d" 0 0
+F B "input_e" 0 0
+F B "restart_cause" 0 0
+F B "restart_wdt" 0 0
+F B "reset_cpu" 0 0
+F B "abs" 1 0
+F B "sleep" 0 0
+F B "get_rtcc" 0 0
+F B "set_rtcc" 1 0
+F B "get_timer0" 0 0
+F B "set_timer0" 1 0
+F B "delay_cycles" 1 0
+F B "setup_counters" 2 0
+F B "setup_wdt" 1 0
+F B "read_bank" 2 0
+F B "write_bank" 3 0
+F B "shift_left" 15 15
+F B "shift_right" 15 15
+F B "rotate_left" 2 0
+F B "rotate_right" 2 0
+F B "_mul" 2 0
+F B "set_tris_a" 1 0
+F B "set_tris_b" 1 0
+F B "set_tris_c" 1 0
+F B "set_tris_d" 1 0
+F B "set_tris_e" 1 0
+F B "get_tris_a" 0 0
+F B "get_tris_b" 0 0
+F B "get_tris_c" 0 0
+F B "get_tris_d" 0 0
+F B "get_tris_e" 0 0
+F B "strcpy" 2 0
+F B "memset" 3 0
+F B "memcpy" 3 0
+F B "isamoung" 2 0
+F B "isamong" 2 0
+F B "bit_set" 2 0
+F B "bit_clear" 2 0
+F B "bit_test" 2 0
+F B "toupper" 1 0
+F B "tolower" 1 0
+F B "swap" 1 0
+F B "printf" 14 15
+F B "fprintf" 14 15
+F B "sprintf" 14 15
+F B "make8" 2 0
+F B "make16" 2 0
+F B "make32" 14 15
+F B "label_address" 11 15
+F B "goto_address" 1 0
+F B "_va_arg" 1 0
+F B "setup_timer_0" 1 0
+F B "offsetofbit" 10 15
+F B "setup_comparator" 1 0
+F B "setup_port_a" 1 0
+F B "setup_adc_ports" 1 0
+F B "setup_adc" 1 0
+F B "set_adc_channel" 1 0
+F B "read_adc" 0 1
+F B "enable_interrupts" 1 0
+F B "disable_interrupts" 1 0
+F B "interrupt_active" 1 0
+F B "clear_interrupt" 1 0
+F B "jump_to_isr" 1 0
+F B "port_b_pullups" 1 0
+F B "ext_int_edge" 1 2
+F B "read_program_eeprom" 1 0
+F B "read_program_memory" 3 0
+F B "read_external_memory" 3 0
+F B "setup_external_memory" 1 0
+F B "setup_timer_1" 1 0
+F B "get_timer1" 0 0
+F B "set_timer1" 1 0
+F B "setup_timer_2" 3 0
+F B "get_timer2" 0 0
+F B "set_timer2" 1 0
+F B "setup_timer_3" 1 0
+F B "set_timer3" 1 0
+F B "get_timer3" 0 0
+F B "setup_ccp1" 1 2
+F B "set_pwm1_duty" 1 0
+F B "setup_ccp2" 1 0
+F B "set_pwm2_duty" 1 0
+F B "setup_vref" 1 0
+F B "setup_low_volt_detect" 1 0
+F B "setup_oscillator" 1 2
+F B "setup_psp" 1 0
+F B "psp_output_full" 0 0
+F B "psp_input_full" 0 0
+F B "psp_overflow" 0 0
+F B "setup_spi" 1 0
+F B "spi_read" 0 1
+F B "spi_write" 1 0
+F B "spi_data_is_in" 0 0
+F B "setup_spi2" 1 0
+F B "spi_read2" 0 1
+F B "spi_write2" 1 0
+F B "spi_data_is_in2" 0 0
+F B "delay_ms" 1 0
+F B "delay_us" 1 0

@@ -1,0 +1,1748 @@
+Wed Dec 28 16:53:18 UserDiv from Layout.INI for AutoECO: 60
+Wed Dec 28 16:53:18 Loaded file C:\ORCAD\ORCAD_10.3\TOOLS\LAYOUT_PLUS\DATA\DEFAULT.TCH
+Wed Dec 28 16:53:19 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\MICROCONTROLADORES_01.LLB
+Wed Dec 28 16:53:19 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\INDUTOR_01.LLB
+Wed Dec 28 16:53:19 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PONTOS_SOLDA_01.LLB
+Wed Dec 28 16:53:19 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SELOS_01.LLB
+Wed Dec 28 16:53:19 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\VARISTORES_01.LLB
+Wed Dec 28 16:53:20 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\FIDUCIAL_01.LLB
+Wed Dec 28 16:53:20 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PONTE_RETIFICADORA_01.LLB
+Wed Dec 28 16:53:20 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SENSORES_01.LLB
+Wed Dec 28 16:53:20 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SENSORES_PRESSAO_01.LLB
+Wed Dec 28 16:53:20 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\POTENCIOMETROS_01.LLB
+Wed Dec 28 16:53:20 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\OPTOS_01.LLB
+Wed Dec 28 16:53:20 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TOMADAS_01.LLB
+Wed Dec 28 16:53:20 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CHAVE_01.LLB
+Wed Dec 28 16:53:21 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSMISSORES_RECEPTORES_01.LLB
+Wed Dec 28 16:53:21 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RELES_01.LLB
+Wed Dec 28 16:53:21 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\BATERIAS_01.LLB
+Wed Dec 28 16:53:21 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\ENCAPSULAMENTOS_01.LLB
+Wed Dec 28 16:53:21 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIODOS_01.LLB
+Wed Dec 28 16:53:21 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_1.LLB
+Wed Dec 28 16:53:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_01.LLB
+Wed Dec 28 16:53:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRIMPOT_MULTIVOLTAS_01.LLB
+Wed Dec 28 16:53:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIP_01.LLB
+Wed Dec 28 16:53:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DISSIPADORES_01.LLB
+Wed Dec 28 16:53:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSISTORES_01.LLB
+Wed Dec 28 16:53:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PECAS_GERAL_01.LLB
+Wed Dec 28 16:53:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Wed Dec 28 16:53:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\LOGOTIPO.LLB
+Wed Dec 28 16:53:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\JUMPER_01.LLB
+Wed Dec 28 16:53:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CRISTAL_01.LLB
+Wed Dec 28 16:53:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\FURACAO_1.LLB
+Wed Dec 28 16:53:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\REGULADORES_01.LLB
+Wed Dec 28 16:53:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CONECTORES_1.LLB
+Wed Dec 28 16:53:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BCON100T.llb
+Wed Dec 28 16:53:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BCON156T.llb
+Wed Dec 28 16:53:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BGA.llb
+Wed Dec 28 16:53:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\CLCC.llb
+Wed Dec 28 16:53:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DCON050T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DCON085T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIMM050F.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIMM050T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIN.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIP100B.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIP100T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DSUBT.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DSUBT_HD.LLB
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ECON100T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\FBUS.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ISA.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\JUMPER.LLB
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\LAYOUT.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\LCON100T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PC104.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCI.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCON100T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCON156T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PGA.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PLCC.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\QUAD.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\QUADB.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\RELAY.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\RF.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SBUS.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM050F.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM050T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM100F.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM100T.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIP.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SM.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SOG.llb
+Wed Dec 28 16:53:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SOJ.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\STIFF.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TELE.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_AXIAL.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CAP_P.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CYLND.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_DIODE.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_DISC.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_RAD.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TO.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TRAINING.LLB
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\VRES.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\WCON100T.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\XT.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ZIGZAG.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CYLND.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_AXIAL.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_RAD.llb
+Wed Dec 28 16:53:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TO.llb
+Wed Dec 28 16:53:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIP_01.LLB
+Wed Dec 28 16:53:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIN.llb
+Wed Dec 28 16:53:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CONECTORES_1.LLB
+Wed Dec 28 16:53:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CONECTORES_1.LLB
+Wed Dec 28 16:53:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\REGULADORES_01.LLB
+Wed Dec 28 16:53:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIP_01.LLB
+Wed Dec 28 16:53:27 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RELES_01.LLB
+Wed Dec 28 16:53:27 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CONECTORES_1.LLB
+Wed Dec 28 16:53:27 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TO.llb
+Wed Dec 28 16:53:27 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_AXIAL.llb
+Wed Dec 28 16:53:27 Unknown net group range
+Wed Dec 28 16:53:27 Unknown net group range
+Wed Dec 28 16:53:27 Unknown net group range
+Wed Dec 28 16:53:27 Unknown net group range
+Wed Dec 28 16:53:27 Unknown net group range
+Wed Dec 28 16:53:27 Unknown net group range
+Wed Dec 28 16:53:27 Unknown net group range
+Wed Dec 28 16:53:27 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:28 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:29 Unknown net group range
+Wed Dec 28 16:53:32 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Wed Dec 28 16:55:01 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:55:01 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:55:02 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:55:02 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:55:12 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\REGULADORES_01.LLB
+Wed Dec 28 16:55:14 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:55:15 Saved as file ~undo.max
+Wed Dec 28 16:55:33 Saved as file ~undo.max
+Wed Dec 28 16:55:42 Saved as file ~undo.max
+Wed Dec 28 16:56:11 Saved as file ~undo.max
+Wed Dec 28 16:56:38 Saved as file ~undo.max
+Wed Dec 28 16:56:42 Saved as file ~undo.max
+Wed Dec 28 16:56:46 Saved as file ~undo.max
+Wed Dec 28 16:56:50 Saved as file ~undo.max
+Wed Dec 28 16:56:56 Saved as file ~undo.max
+Wed Dec 28 16:56:58 Saved as file ~undo.max
+Wed Dec 28 16:56:59 Saved as file ~undo.max
+Wed Dec 28 16:57:02 Saved as file ~undo.max
+Wed Dec 28 16:57:08 Saved as file ~undo.max
+Wed Dec 28 16:57:17 Saved as file ~undo.max
+Wed Dec 28 16:57:23 Saved as file ~undo.max
+Wed Dec 28 16:57:27 Saved as file ~undo.max
+Wed Dec 28 16:57:30 Saved as file ~undo.max
+Wed Dec 28 16:57:32 Saved as file ~undo.max
+Wed Dec 28 16:57:34 Saved as file ~undo.max
+Wed Dec 28 16:57:36 Saved as file ~undo.max
+Wed Dec 28 16:57:38 Saved as file ~undo.max
+Wed Dec 28 16:58:05 Saved as file ~undo.max
+Wed Dec 28 16:58:10 Saved as file ~undo.max
+Wed Dec 28 16:58:17 Saved as file ~undo.max
+Wed Dec 28 16:58:19 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Wed Dec 28 16:58:24 Saved as file ~undo.max
+Wed Dec 28 16:58:33 Saved as file ~undo.max
+Wed Dec 28 16:58:39 Saved as file ~undo.max
+Wed Dec 28 16:58:42 Saved as file ~undo.max
+Wed Dec 28 16:58:50 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:58:50 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:58:51 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:58:51 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:58:58 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_01.LLB
+Wed Dec 28 16:59:00 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:02 Saved as file ~undo.max
+Wed Dec 28 16:59:10 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:10 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:10 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:10 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:14 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_01.LLB
+Wed Dec 28 16:59:15 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:19 Saved as file ~undo.max
+Wed Dec 28 16:59:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:27 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_01.LLB
+Wed Dec 28 16:59:28 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:32 Saved as file ~undo.max
+Wed Dec 28 16:59:46 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:46 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:46 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:46 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 16:59:59 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSISTORES_01.LLB
+Wed Dec 28 17:00:00 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Wed Dec 28 17:00:08 Saved as file ~undo.max
+Wed Dec 28 17:00:33 Saved as file ~undo.max
+Wed Dec 28 17:00:36 Saved as file ~undo.max
+Wed Dec 28 17:00:38 Saved as file ~undo.max
+Wed Dec 28 17:00:41 Saved as file ~undo.max
+Wed Dec 28 17:00:48 Saved as file ~undo.max
+Wed Dec 28 17:00:51 Saved as file ~undo.max
+Wed Dec 28 17:00:53 Saved as file ~undo.max
+Wed Dec 28 17:00:56 Saved as file ~undo.max
+Wed Dec 28 17:00:59 Saved as file ~undo.max
+Wed Dec 28 17:01:02 Saved as file ~undo.max
+Wed Dec 28 17:01:07 Saved as file ~undo.max
+Wed Dec 28 17:01:13 Saved as file ~undo.max
+Wed Dec 28 17:01:21 Saved as file ~undo.max
+Wed Dec 28 17:01:24 Saved as file ~undo.max
+Wed Dec 28 17:01:28 Saved as file ~undo.max
+Wed Dec 28 17:01:30 Saved as file ~undo.max
+Wed Dec 28 17:01:35 Saved as file ~undo.max
+Wed Dec 28 17:01:41 Saved as file ~undo.max
+Wed Dec 28 17:01:42 Saved as file ~undo.max
+Wed Dec 28 17:01:45 Saved as file ~undo.max
+Wed Dec 28 17:01:48 Saved as file ~undo.max
+Wed Dec 28 17:01:50 Saved as file ~undo.max
+Wed Dec 28 17:01:55 Saved as file ~undo.max
+Wed Dec 28 17:01:59 Saved as file ~undo.max
+Wed Dec 28 17:02:00 Saved as file ~undo.max
+Wed Dec 28 17:02:03 Saved as file ~undo.max
+Wed Dec 28 17:02:05 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Wed Dec 28 17:02:11 Saved as file ~undo.max
+Wed Dec 28 17:02:13 Saved as file ~undo.max
+Wed Dec 28 17:02:16 Saved as file ~undo.max
+Wed Dec 28 17:02:18 Saved as file ~undo.max
+Wed Dec 28 17:02:20 Saved as file ~undo.max
+Wed Dec 28 17:02:23 Saved as file ~undo.max
+Wed Dec 28 17:02:26 Saved as file ~undo.max
+Wed Dec 28 17:02:28 Saved as file ~undo.max
+Wed Dec 28 17:02:31 Saved as file ~undo.max
+Wed Dec 28 17:02:33 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Wed Dec 28 17:04:35 Saved as file BACKUP1.MAX
+Wed Dec 28 17:09:21 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Wed Dec 28 17:14:49 Saved as file ~undo.max
+Wed Dec 28 17:14:51 Saved as file ~undo.max
+Wed Dec 28 17:14:53 Saved as file ~undo.max
+Wed Dec 28 17:14:56 Saved as file ~undo.max
+Wed Dec 28 17:14:58 Saved as file ~undo.max
+Wed Dec 28 17:15:01 Saved as file ~undo.max
+Wed Dec 28 17:15:04 Saved as file ~undo.max
+Wed Dec 28 17:15:05 Saved as file BACKUP1.MAX
+Wed Dec 28 17:15:07 Saved as file ~undo.max
+Wed Dec 28 17:15:09 Saved as file ~undo.max
+Wed Dec 28 17:15:16 Saved as file ~undo.max
+Wed Dec 28 17:15:19 Saved as file ~undo.max
+Wed Dec 28 17:15:21 Saved as file ~undo.max
+Wed Dec 28 17:15:24 Saved as file ~undo.max
+Wed Dec 28 17:15:27 Saved as file ~undo.max
+Wed Dec 28 17:15:34 Saved as file ~undo.max
+Wed Dec 28 17:16:00 Saved as file ~undo.max
+Wed Dec 28 17:16:04 Saved as file ~undo.max
+Wed Dec 28 17:16:07 Saved as file ~undo.max
+Wed Dec 28 17:16:10 Saved as file ~undo.max
+Wed Dec 28 17:16:14 Saved as file ~undo.max
+Wed Dec 28 17:16:17 Saved as file ~undo.max
+Wed Dec 28 17:16:21 Saved as file ~undo.max
+Wed Dec 28 17:16:24 Saved as file ~undo.max
+Wed Dec 28 17:16:27 Saved as file ~undo.max
+Wed Dec 28 17:16:32 Saved as file ~undo.max
+Wed Dec 28 17:16:35 Saved as file ~undo.max
+Wed Dec 28 17:16:39 Saved as file ~undo.max
+Wed Dec 28 17:16:45 Saved as file ~undo.max
+Wed Dec 28 17:16:48 Saved as file ~undo.max
+Wed Dec 28 17:16:52 Saved as file ~undo.max
+Wed Dec 28 17:16:59 Saved as file ~undo.max
+Wed Dec 28 17:17:02 Saved as file ~undo.max
+Wed Dec 28 17:17:04 Saved as file ~undo.max
+Wed Dec 28 17:17:07 Saved as file ~undo.max
+Wed Dec 28 17:17:10 Saved as file ~undo.max
+Wed Dec 28 17:17:13 Saved as file ~undo.max
+Wed Dec 28 17:17:17 Saved as file ~undo.max
+Wed Dec 28 17:17:22 Saved as file ~undo.max
+Wed Dec 28 17:17:25 Saved as file ~undo.max
+Wed Dec 28 17:17:27 Saved as file ~undo.max
+Wed Dec 28 17:17:30 Saved as file ~undo.max
+Wed Dec 28 17:17:33 Saved as file ~undo.max
+Wed Dec 28 17:17:36 Saved as file ~undo.max
+Wed Dec 28 17:17:38 Saved as file ~undo.max
+Wed Dec 28 17:17:41 Saved as file ~undo.max
+Wed Dec 28 17:17:43 Saved as file ~undo.max
+Wed Dec 28 17:17:46 Saved as file ~undo.max
+Wed Dec 28 17:17:49 Saved as file ~undo.max
+Wed Dec 28 17:17:52 Saved as file ~undo.max
+Wed Dec 28 17:17:55 Saved as file ~undo.max
+Wed Dec 28 17:17:57 Saved as file ~undo.max
+Wed Dec 28 17:17:59 Saved as file ~undo.max
+Wed Dec 28 17:18:02 Saved as file ~undo.max
+Wed Dec 28 17:18:11 Saved as file ~undo.max
+Wed Dec 28 17:18:14 Saved as file ~undo.max
+Wed Dec 28 17:18:18 Saved as file ~undo.max
+Wed Dec 28 17:18:21 Saved as file ~undo.max
+Wed Dec 28 17:18:25 Saved as file ~undo.max
+Wed Dec 28 17:18:28 Saved as file ~undo.max
+Wed Dec 28 17:18:31 Saved as file ~undo.max
+Wed Dec 28 17:18:34 Saved as file ~undo.max
+Wed Dec 28 17:19:51 Saved as file ~undo.max
+Wed Dec 28 17:19:54 Saved as file ~undo.max
+Wed Dec 28 17:19:56 Saved as file ~undo.max
+Wed Dec 28 17:20:02 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Wed Dec 28 17:20:27 Saved as file ~undo.max
+Wed Dec 28 17:20:28 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Wed Dec 28 17:21:01 Saved as file ~undo.max
+Wed Dec 28 17:22:17 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Wed Dec 28 17:25:28 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 08:13:19 Saved as file ~undo.max
+Thu Dec 29 08:13:21 Saved as file ~undo.max
+Thu Dec 29 08:13:26 Saved as file ~undo.max
+Thu Dec 29 08:13:28 Saved as file ~undo.max
+Thu Dec 29 08:13:29 Saved as file ~undo.max
+Thu Dec 29 08:13:32 Saved as file ~undo.max
+Thu Dec 29 08:13:34 Saved as file ~undo.max
+Thu Dec 29 08:13:35 Saved as file ~undo.max
+Thu Dec 29 08:13:37 Saved as file ~undo.max
+Thu Dec 29 08:13:38 Saved as file ~undo.max
+Thu Dec 29 08:13:40 Saved as file ~undo.max
+Thu Dec 29 08:13:42 Saved as file ~undo.max
+Thu Dec 29 08:13:45 Saved as file ~undo.max
+Thu Dec 29 08:13:46 Saved as file ~undo.max
+Thu Dec 29 08:13:48 Saved as file ~undo.max
+Thu Dec 29 08:13:50 Saved as file ~undo.max
+Thu Dec 29 08:13:55 Saved as file ~undo.max
+Thu Dec 29 08:13:58 Saved as file ~undo.max
+Thu Dec 29 08:14:03 Saved as file ~undo.max
+Thu Dec 29 08:14:06 Saved as file ~undo.max
+Thu Dec 29 08:14:08 Saved as file ~undo.max
+Thu Dec 29 08:14:12 Saved as file ~undo.max
+Thu Dec 29 08:16:31 Saved as file ~undo.max
+Thu Dec 29 08:16:34 Saved as file ~undo.max
+Thu Dec 29 08:16:38 Saved as file ~undo.max
+Thu Dec 29 08:16:40 Saved as file ~undo.max
+Thu Dec 29 08:16:44 Saved as file ~undo.max
+Thu Dec 29 08:16:46 Saved as file ~undo.max
+Thu Dec 29 08:16:48 Saved as file ~undo.max
+Thu Dec 29 08:16:51 Saved as file ~undo.max
+Thu Dec 29 08:17:11 Saved as file ~undo.max
+Thu Dec 29 08:17:13 Saved as file ~undo.max
+Thu Dec 29 08:17:16 Saved as file ~undo.max
+Thu Dec 29 08:17:19 Saved as file ~undo.max
+Thu Dec 29 08:17:21 Saved as file ~undo.max
+Thu Dec 29 08:17:24 Saved as file ~undo.max
+Thu Dec 29 08:17:32 Saved as file ~undo.max
+Thu Dec 29 08:17:46 Saved as file ~undo.max
+Thu Dec 29 08:17:47 Saved as file ~undo.max
+Thu Dec 29 08:17:49 Saved as file ~undo.max
+Thu Dec 29 08:17:52 Saved as file ~undo.max
+Thu Dec 29 08:18:00 Saved as file ~undo.max
+Thu Dec 29 08:18:18 Saved as file ~undo.max
+Thu Dec 29 08:19:35 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 08:19:35 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 08:19:35 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 08:19:35 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 08:19:53 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PECAS_GERAL_01.LLB
+Thu Dec 29 08:19:53 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Thu Dec 29 08:19:55 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 08:19:57 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 08:19:57 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 08:20:02 Saved as file ~undo.max
+Thu Dec 29 08:20:27 Saved as file ~undo.max
+Thu Dec 29 08:20:49 Saved as file ~undo.max
+Thu Dec 29 08:21:01 Saved as file ~undo.max
+Thu Dec 29 08:21:26 Saved as file ~undo.max
+Thu Dec 29 08:21:54 Saved as file ~undo.max
+Thu Dec 29 08:22:09 Saved as file ~undo.max
+Thu Dec 29 08:22:19 Saved as file ~undo.max
+Thu Dec 29 08:22:48 Saved as file ~undo.max
+Thu Dec 29 08:23:13 Saved as file ~undo.max
+Thu Dec 29 08:23:22 Saved as file ~undo.max
+Thu Dec 29 08:23:41 Saved as file ~undo.max
+Thu Dec 29 08:23:50 Saved as file ~undo.max
+Thu Dec 29 08:23:50 Saved as file BACKUP1.MAX
+Thu Dec 29 08:24:05 Saved as file ~undo.max
+Thu Dec 29 08:24:24 Saved as file ~undo.max
+Thu Dec 29 08:24:32 Saved as file ~undo.max
+Thu Dec 29 08:24:38 Saved as file ~undo.max
+Thu Dec 29 08:24:40 Saved as file ~undo.max
+Thu Dec 29 08:24:58 Saved as file ~undo.max
+Thu Dec 29 08:25:08 Saved as file ~undo.max
+Thu Dec 29 08:25:11 Saved as file ~undo.max
+Thu Dec 29 08:25:15 Saved as file ~undo.max
+Thu Dec 29 08:25:30 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 08:34:20 Saved as file BACKUP1.MAX
+Thu Dec 29 08:40:52 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 08:44:50 Saved as file BACKUP1.MAX
+Thu Dec 29 08:55:20 Saved as file BACKUP1.MAX
+Thu Dec 29 09:05:50 Saved as file BACKUP1.MAX
+Thu Dec 29 09:16:20 Saved as file BACKUP1.MAX
+Thu Dec 29 09:26:50 Saved as file BACKUP1.MAX
+Thu Dec 29 09:37:20 Saved as file BACKUP1.MAX
+Thu Dec 29 09:47:50 Saved as file BACKUP1.MAX
+Thu Dec 29 09:58:20 Saved as file BACKUP1.MAX
+Thu Dec 29 10:08:50 Saved as file BACKUP1.MAX
+Thu Dec 29 10:19:20 Saved as file BACKUP1.MAX
+Thu Dec 29 10:29:50 Saved as file BACKUP1.MAX
+Thu Dec 29 10:34:12 Saved as file ~undo.max
+Thu Dec 29 10:34:13 Saved as file ~undo.max
+Thu Dec 29 10:34:15 Saved as file ~undo.max
+Thu Dec 29 10:34:17 Saved as file ~undo.max
+Thu Dec 29 10:34:18 Saved as file ~undo.max
+Thu Dec 29 10:34:20 Saved as file ~undo.max
+Thu Dec 29 10:34:21 Saved as file ~undo.max
+Thu Dec 29 10:34:37 Saved as file ~undo.max
+Thu Dec 29 10:34:38 Saved as file ~undo.max
+Thu Dec 29 10:34:40 Saved as file ~undo.max
+Thu Dec 29 10:34:47 Saved as file ~undo.max
+Thu Dec 29 10:34:49 Saved as file ~undo.max
+Thu Dec 29 10:34:51 Saved as file ~undo.max
+Thu Dec 29 10:34:53 Saved as file ~undo.max
+Thu Dec 29 10:34:55 Saved as file ~undo.max
+Thu Dec 29 10:34:56 Saved as file ~undo.max
+Thu Dec 29 10:34:58 Saved as file ~undo.max
+Thu Dec 29 10:35:22 Saved as file ~undo.max
+Thu Dec 29 10:35:30 Saved as file ~undo.max
+Thu Dec 29 10:35:37 Saved as file ~undo.max
+Thu Dec 29 10:35:44 Saved as file ~undo.max
+Thu Dec 29 10:36:01 Saved as file ~undo.max
+Thu Dec 29 10:36:07 Saved as file ~undo.max
+Thu Dec 29 10:36:09 Saved as file ~undo.max
+Thu Dec 29 10:36:11 Saved as file ~undo.max
+Thu Dec 29 10:36:19 Saved as file ~undo.max
+Thu Dec 29 10:36:27 Saved as file ~undo.max
+Thu Dec 29 10:36:29 Saved as file ~undo.max
+Thu Dec 29 10:36:41 Saved as file ~undo.max
+Thu Dec 29 10:37:08 Saved as file ~undo.max
+Thu Dec 29 10:37:24 Saved as file ~undo.max
+Thu Dec 29 10:37:48 Saved as file ~undo.max
+Thu Dec 29 10:38:02 Saved as file ~undo.max
+Thu Dec 29 10:38:09 Saved as file ~undo.max
+Thu Dec 29 10:38:32 Saved as file ~undo.max
+Thu Dec 29 10:39:07 Saved as file ~undo.max
+Thu Dec 29 10:39:09 Saved as file ~undo.max
+Thu Dec 29 10:39:11 Saved as file ~undo.max
+Thu Dec 29 10:39:13 Saved as file ~undo.max
+Thu Dec 29 10:39:15 Saved as file ~undo.max
+Thu Dec 29 10:39:16 Saved as file ~undo.max
+Thu Dec 29 10:39:19 Saved as file ~undo.max
+Thu Dec 29 10:39:21 Saved as file ~undo.max
+Thu Dec 29 10:39:22 Saved as file ~undo.max
+Thu Dec 29 10:39:24 Saved as file ~undo.max
+Thu Dec 29 10:39:53 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 10:40:20 Saved as file BACKUP1.MAX
+Thu Dec 29 10:42:56 Saved as file ~undo.max
+Thu Dec 29 10:43:01 Saved as file ~undo.max
+Thu Dec 29 10:43:17 Saved as file ~undo.max
+Thu Dec 29 10:43:26 Saved as file ~undo.max
+Thu Dec 29 10:43:43 Saved as file ~undo.max
+Thu Dec 29 10:43:58 Saved as file ~undo.max
+Thu Dec 29 10:44:40 Saved as file ~undo.max
+Thu Dec 29 10:45:20 Saved as file ~undo.max
+Thu Dec 29 10:45:27 Saved as file ~undo.max
+Thu Dec 29 10:45:33 Saved as file ~undo.max
+Thu Dec 29 10:45:48 Saved as file ~undo.max
+Thu Dec 29 10:45:59 Saved as file ~undo.max
+Thu Dec 29 10:46:02 Saved as file ~undo.max
+Thu Dec 29 10:46:04 Saved as file ~undo.max
+Thu Dec 29 10:46:11 Saved as file ~undo.max
+Thu Dec 29 10:51:05 Saved as file ~undo.max
+Thu Dec 29 10:51:20 Saved as file BACKUP1.MAX
+Thu Dec 29 10:51:35 Saved as file ~undo.max
+Thu Dec 29 10:51:48 Saved as file ~undo.max
+Thu Dec 29 10:51:52 Saved as file ~undo.max
+Thu Dec 29 10:51:55 Saved as file ~undo.max
+Thu Dec 29 10:51:57 Saved as file ~undo.max
+Thu Dec 29 10:51:58 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 10:52:05 Saved as file ~undo.max
+Thu Dec 29 10:52:07 Saved as file ~undo.max
+Thu Dec 29 10:52:09 Saved as file ~undo.max
+Thu Dec 29 10:52:33 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 10:53:18 Saved as file ~undo.max
+Thu Dec 29 10:53:35 Saved as file ~undo.max
+Thu Dec 29 10:53:37 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 10:54:17 Saved as file ~undo.max
+Thu Dec 29 10:54:20 Saved as file ~undo.max
+Thu Dec 29 10:54:23 Saved as file ~undo.max
+Thu Dec 29 10:54:25 Saved as file ~undo.max
+Thu Dec 29 10:54:27 Saved as file ~undo.max
+Thu Dec 29 10:54:30 Saved as file ~undo.max
+Thu Dec 29 10:54:31 Saved as file ~undo.max
+Thu Dec 29 10:54:32 Saved as file ~undo.max
+Thu Dec 29 11:01:50 Saved as file BACKUP1.MAX
+Thu Dec 29 11:03:41 Saved as file ~undo.max
+Thu Dec 29 11:03:43 Saved as file ~undo.max
+Thu Dec 29 11:03:45 Saved as file ~undo.max
+Thu Dec 29 11:03:47 Saved as file ~undo.max
+Thu Dec 29 11:03:49 Saved as file ~undo.max
+Thu Dec 29 11:05:40 Saved as file ~undo.max
+Thu Dec 29 11:05:42 Saved as file ~undo.max
+Thu Dec 29 11:05:43 Saved as file ~undo.max
+Thu Dec 29 11:05:45 Saved as file ~undo.max
+Thu Dec 29 11:05:47 Saved as file ~undo.max
+Thu Dec 29 11:05:49 Saved as file ~undo.max
+Thu Dec 29 11:05:51 Saved as file ~undo.max
+Thu Dec 29 11:05:53 Saved as file ~undo.max
+Thu Dec 29 11:05:55 Saved as file ~undo.max
+Thu Dec 29 11:05:56 Saved as file ~undo.max
+Thu Dec 29 11:06:00 Saved as file ~undo.max
+Thu Dec 29 11:06:23 Saved as file ~undo.max
+Thu Dec 29 11:06:28 Saved as file ~undo.max
+Thu Dec 29 11:06:36 Saved as file ~undo.max
+Thu Dec 29 11:06:45 Saved as file ~undo.max
+Thu Dec 29 11:06:52 Saved as file ~undo.max
+Thu Dec 29 11:06:58 Saved as file ~undo.max
+Thu Dec 29 11:07:00 Saved as file ~undo.max
+Thu Dec 29 11:07:35 Saved as file ~undo.max
+Thu Dec 29 11:07:45 Saved as file ~undo.max
+Thu Dec 29 11:07:47 Saved as file ~undo.max
+Thu Dec 29 11:07:51 Saved as file ~undo.max
+Thu Dec 29 11:07:53 Saved as file ~undo.max
+Thu Dec 29 11:07:54 Saved as file ~undo.max
+Thu Dec 29 11:07:58 Saved as file ~undo.max
+Thu Dec 29 11:07:59 Saved as file ~undo.max
+Thu Dec 29 11:08:04 Saved as file ~undo.max
+Thu Dec 29 11:08:10 Saved as file ~undo.max
+Thu Dec 29 11:08:14 Saved as file ~undo.max
+Thu Dec 29 11:09:06 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:12:36 Saved as file ~undo.max
+Thu Dec 29 11:12:38 Saved as file ~undo.max
+Thu Dec 29 11:12:40 Saved as file ~undo.max
+Thu Dec 29 11:12:41 Saved as file ~undo.max
+Thu Dec 29 11:12:50 Saved as file BACKUP1.MAX
+Thu Dec 29 11:12:58 Saved as file ~undo.max
+Thu Dec 29 11:14:02 Saved as file ~undo.max
+Thu Dec 29 11:14:06 Saved as file ~undo.max
+Thu Dec 29 11:14:08 Saved as file ~undo.max
+Thu Dec 29 11:14:10 Saved as file ~undo.max
+Thu Dec 29 11:14:15 Saved as file ~undo.max
+Thu Dec 29 11:14:27 Saved as file ~undo.max
+Thu Dec 29 11:14:34 Saved as file ~undo.max
+Thu Dec 29 11:14:45 Saved as file ~undo.max
+Thu Dec 29 11:14:59 Saved as file ~undo.max
+Thu Dec 29 11:15:15 Saved as file ~undo.max
+Thu Dec 29 11:15:35 Saved as file ~undo.max
+Thu Dec 29 11:15:38 Saved as file ~undo.max
+Thu Dec 29 11:15:50 Saved as file ~undo.max
+Thu Dec 29 11:16:02 Saved as file ~undo.max
+Thu Dec 29 11:16:32 Saved as file ~undo.max
+Thu Dec 29 11:16:43 Saved as file ~undo.max
+Thu Dec 29 11:17:05 Saved as file ~undo.max
+Thu Dec 29 11:17:13 Saved as file ~undo.max
+Thu Dec 29 11:17:15 Saved as file ~undo.max
+Thu Dec 29 11:17:39 Saved as file ~undo.max
+Thu Dec 29 11:18:16 Saved as file ~undo.max
+Thu Dec 29 11:18:17 Saved as file ~undo.max
+Thu Dec 29 11:18:25 Saved as file ~undo.max
+Thu Dec 29 11:18:27 Saved as file ~undo.max
+Thu Dec 29 11:18:32 Saved as file ~undo.max
+Thu Dec 29 11:19:04 Saved as file ~undo.max
+Thu Dec 29 11:19:10 Saved as file ~undo.max
+Thu Dec 29 11:19:28 Saved as file ~undo.max
+Thu Dec 29 11:19:33 Saved as file ~undo.max
+Thu Dec 29 11:19:35 Saved as file ~undo.max
+Thu Dec 29 11:19:39 Saved as file ~undo.max
+Thu Dec 29 11:19:45 Saved as file ~undo.max
+Thu Dec 29 11:20:02 Saved as file ~undo.max
+Thu Dec 29 11:20:05 Saved as file ~undo.max
+Thu Dec 29 11:20:11 Saved as file ~undo.max
+Thu Dec 29 11:20:18 Saved as file ~undo.max
+Thu Dec 29 11:20:40 Saved as file ~undo.max
+Thu Dec 29 11:20:54 Saved as file ~undo.max
+Thu Dec 29 11:21:00 Saved as file ~undo.max
+Thu Dec 29 11:21:12 Saved as file ~undo.max
+Thu Dec 29 11:21:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:21:41 Saved as file ~undo.max
+Thu Dec 29 11:21:47 Saved as file ~undo.max
+Thu Dec 29 11:21:56 Saved as file ~undo.max
+Thu Dec 29 11:21:59 Saved as file ~undo.max
+Thu Dec 29 11:22:07 Saved as file ~undo.max
+Thu Dec 29 11:23:11 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:24:20 Saved as file BACKUP1.MAX
+Thu Dec 29 11:27:02 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:27:20 Saved as file ~undo.max
+Thu Dec 29 11:28:51 Saved as file ~undo.max
+Thu Dec 29 11:28:56 Saved as file ~undo.max
+Thu Dec 29 11:28:59 Saved as file ~undo.max
+Thu Dec 29 11:29:02 Saved as file ~undo.max
+Thu Dec 29 11:29:04 Saved as file ~undo.max
+Thu Dec 29 11:29:06 Saved as file ~undo.max
+Thu Dec 29 11:29:07 Saved as file ~undo.max
+Thu Dec 29 11:29:10 Saved as file ~undo.max
+Thu Dec 29 11:29:28 Saved as file ~undo.max
+Thu Dec 29 11:29:30 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:29:53 Saved as file ~undo.max
+Thu Dec 29 11:29:54 Saved as file ~undo.max
+Thu Dec 29 11:29:56 Saved as file ~undo.max
+Thu Dec 29 11:29:57 Saved as file ~undo.max
+Thu Dec 29 11:29:59 Saved as file ~undo.max
+Thu Dec 29 11:30:01 Saved as file ~undo.max
+Thu Dec 29 11:30:03 Saved as file ~undo.max
+Thu Dec 29 11:30:05 Saved as file ~undo.max
+Thu Dec 29 11:30:09 Saved as file ~undo.max
+Thu Dec 29 11:30:12 Saved as file ~undo.max
+Thu Dec 29 11:30:14 Saved as file ~undo.max
+Thu Dec 29 11:30:16 Saved as file ~undo.max
+Thu Dec 29 11:30:20 Saved as file ~undo.max
+Thu Dec 29 11:30:21 Saved as file ~undo.max
+Thu Dec 29 11:30:24 Saved as file ~undo.max
+Thu Dec 29 11:30:48 Saved as file ~undo.max
+Thu Dec 29 11:30:56 Saved as file ~undo.max
+Thu Dec 29 11:31:00 Saved as file ~undo.max
+Thu Dec 29 11:32:41 Saved as file ~undo.max
+Thu Dec 29 11:32:55 Saved as file ~undo.max
+Thu Dec 29 11:32:57 Saved as file ~undo.max
+Thu Dec 29 11:32:59 Saved as file ~undo.max
+Thu Dec 29 11:33:14 Saved as file ~undo.max
+Thu Dec 29 11:33:26 Saved as file ~undo.max
+Thu Dec 29 11:33:36 Saved as file ~undo.max
+Thu Dec 29 11:33:51 Saved as file ~undo.max
+Thu Dec 29 11:33:58 Saved as file ~undo.max
+Thu Dec 29 11:34:01 Saved as file ~undo.max
+Thu Dec 29 11:34:07 Saved as file ~undo.max
+Thu Dec 29 11:34:09 Saved as file ~undo.max
+Thu Dec 29 11:34:13 Saved as file ~undo.max
+Thu Dec 29 11:34:19 Saved as file ~undo.max
+Thu Dec 29 11:34:21 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:34:29 Saved as file ~undo.max
+Thu Dec 29 11:34:32 Saved as file ~undo.max
+Thu Dec 29 11:34:37 Saved as file ~undo.max
+Thu Dec 29 11:35:05 Saved as file ~undo.max
+Thu Dec 29 11:35:07 Saved as file ~undo.max
+Thu Dec 29 11:35:15 Saved as file ~undo.max
+Thu Dec 29 11:35:28 Saved as file ~undo.max
+Thu Dec 29 11:35:41 Saved as file ~undo.max
+Thu Dec 29 11:35:50 Saved as file BACKUP1.MAX
+Thu Dec 29 11:35:57 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:36:07 Saved as file ~undo.max
+Thu Dec 29 11:36:15 Saved as file ~undo.max
+Thu Dec 29 11:36:22 Saved as file ~undo.max
+Thu Dec 29 11:36:23 Saved as file ~undo.max
+Thu Dec 29 11:36:25 Saved as file ~undo.max
+Thu Dec 29 11:36:27 Saved as file ~undo.max
+Thu Dec 29 11:36:28 Saved as file ~undo.max
+Thu Dec 29 11:36:30 Saved as file ~undo.max
+Thu Dec 29 11:36:32 Saved as file ~undo.max
+Thu Dec 29 11:36:33 Saved as file ~undo.max
+Thu Dec 29 11:36:36 Saved as file ~undo.max
+Thu Dec 29 11:36:37 Saved as file ~undo.max
+Thu Dec 29 11:36:39 Saved as file ~undo.max
+Thu Dec 29 11:36:40 Saved as file ~undo.max
+Thu Dec 29 11:36:42 Saved as file ~undo.max
+Thu Dec 29 11:36:44 Saved as file ~undo.max
+Thu Dec 29 11:36:47 Saved as file ~undo.max
+Thu Dec 29 11:36:49 Saved as file ~undo.max
+Thu Dec 29 11:36:52 Saved as file ~undo.max
+Thu Dec 29 11:36:54 Saved as file ~undo.max
+Thu Dec 29 11:37:18 Saved as file ~undo.max
+Thu Dec 29 11:37:35 Saved as file ~undo.max
+Thu Dec 29 11:37:42 Saved as file ~undo.max
+Thu Dec 29 11:37:49 Saved as file ~undo.max
+Thu Dec 29 11:37:51 Saved as file ~undo.max
+Thu Dec 29 11:38:16 Saved as file ~undo.max
+Thu Dec 29 11:42:54 Saved as file ~undo.max
+Thu Dec 29 11:43:03 Saved as file ~undo.max
+Thu Dec 29 11:43:07 Saved as file ~undo.max
+Thu Dec 29 11:43:11 Saved as file ~undo.max
+Thu Dec 29 11:43:20 Saved as file ~undo.max
+Thu Dec 29 11:43:29 Saved as file ~undo.max
+Thu Dec 29 11:43:38 Saved as file ~undo.max
+Thu Dec 29 11:43:41 Saved as file ~undo.max
+Thu Dec 29 11:43:43 Saved as file ~undo.max
+Thu Dec 29 11:43:46 Saved as file ~undo.max
+Thu Dec 29 11:43:57 Saved as file ~undo.max
+Thu Dec 29 11:44:02 Saved as file ~undo.max
+Thu Dec 29 11:44:04 Saved as file ~undo.max
+Thu Dec 29 11:44:14 Saved as file ~undo.max
+Thu Dec 29 11:44:20 Saved as file ~undo.max
+Thu Dec 29 11:44:56 Saved as file ~undo.max
+Thu Dec 29 11:45:35 Saved as file ~undo.max
+Thu Dec 29 11:45:38 Saved as file ~undo.max
+Thu Dec 29 11:45:41 Saved as file ~undo.max
+Thu Dec 29 11:45:48 Saved as file ~undo.max
+Thu Dec 29 11:45:49 Saved as file ~undo.max
+Thu Dec 29 11:45:51 Saved as file ~undo.max
+Thu Dec 29 11:45:53 Saved as file ~undo.max
+Thu Dec 29 11:45:57 Saved as file ~undo.max
+Thu Dec 29 11:45:59 Saved as file ~undo.max
+Thu Dec 29 11:46:01 Saved as file ~undo.max
+Thu Dec 29 11:46:02 Saved as file ~undo.max
+Thu Dec 29 11:46:04 Saved as file ~undo.max
+Thu Dec 29 11:46:09 Saved as file ~undo.max
+Thu Dec 29 11:46:39 Saved as file ~undo.max
+Thu Dec 29 11:46:48 Saved as file ~undo.max
+Thu Dec 29 11:46:50 Saved as file BACKUP1.MAX
+Thu Dec 29 11:46:53 Saved as file ~undo.max
+Thu Dec 29 11:46:56 Saved as file ~undo.max
+Thu Dec 29 11:47:02 Saved as file ~undo.max
+Thu Dec 29 11:47:05 Saved as file ~undo.max
+Thu Dec 29 11:47:07 Saved as file ~undo.max
+Thu Dec 29 11:47:11 Saved as file ~undo.max
+Thu Dec 29 11:47:13 Saved as file ~undo.max
+Thu Dec 29 11:47:15 Saved as file ~undo.max
+Thu Dec 29 11:47:17 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:47:36 Saved as file ~undo.max
+Thu Dec 29 11:47:38 Saved as file ~undo.max
+Thu Dec 29 11:47:45 Saved as file ~undo.max
+Thu Dec 29 11:47:52 Saved as file ~undo.max
+Thu Dec 29 11:47:57 Saved as file ~undo.max
+Thu Dec 29 11:47:59 Saved as file ~undo.max
+Thu Dec 29 11:48:01 Saved as file ~undo.max
+Thu Dec 29 11:48:07 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:48:57 Saved as file ~undo.max
+Thu Dec 29 11:49:05 Saved as file ~undo.max
+Thu Dec 29 11:49:22 Saved as file ~undo.max
+Thu Dec 29 11:49:32 Saved as file ~undo.max
+Thu Dec 29 11:49:35 Saved as file ~undo.max
+Thu Dec 29 11:49:38 Saved as file ~undo.max
+Thu Dec 29 11:49:40 Saved as file ~undo.max
+Thu Dec 29 11:49:42 Saved as file ~undo.max
+Thu Dec 29 11:49:44 Saved as file ~undo.max
+Thu Dec 29 11:49:46 Saved as file ~undo.max
+Thu Dec 29 11:49:49 Saved as file ~undo.max
+Thu Dec 29 11:49:50 Saved as file ~undo.max
+Thu Dec 29 11:49:52 Saved as file ~undo.max
+Thu Dec 29 11:49:54 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:50:04 Saved as file ~undo.max
+Thu Dec 29 11:50:42 Saved as file ~undo.max
+Thu Dec 29 11:50:53 Saved as file ~undo.max
+Thu Dec 29 11:50:59 Saved as file ~undo.max
+Thu Dec 29 11:51:08 Saved as file ~undo.max
+Thu Dec 29 11:51:20 Saved as file ~undo.max
+Thu Dec 29 11:51:24 Saved as file ~undo.max
+Thu Dec 29 11:51:31 Saved as file ~undo.max
+Thu Dec 29 11:51:36 Saved as file ~undo.max
+Thu Dec 29 11:51:38 Saved as file ~undo.max
+Thu Dec 29 11:51:45 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 11:51:50 Saved as file ~undo.max
+Thu Dec 29 11:51:56 Saved as file ~undo.max
+Thu Dec 29 11:53:14 Saved as file ~undo.max
+Thu Dec 29 11:53:23 Saved as file ~undo.max
+Thu Dec 29 11:53:28 Saved as file ~undo.max
+Thu Dec 29 11:53:37 Saved as file ~undo.max
+Thu Dec 29 11:53:43 Saved as file ~undo.max
+Thu Dec 29 11:53:46 Saved as file ~undo.max
+Thu Dec 29 11:57:50 Saved as file BACKUP1.MAX
+Thu Dec 29 12:02:15 Saved as file ~undo.max
+Thu Dec 29 12:02:19 Saved as file ~undo.max
+Thu Dec 29 12:02:21 Saved as file ~undo.max
+Thu Dec 29 12:02:26 Saved as file ~undo.max
+Thu Dec 29 12:02:50 Saved as file ~undo.max
+Thu Dec 29 12:02:55 Saved as file ~undo.max
+Thu Dec 29 12:03:01 Saved as file ~undo.max
+Thu Dec 29 12:03:03 Saved as file ~undo.max
+Thu Dec 29 12:03:05 Saved as file ~undo.max
+Thu Dec 29 12:06:31 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 13:14:40 Saved as file ~undo.max
+Thu Dec 29 13:20:27 Saved as file ~undo.max
+Thu Dec 29 13:20:28 Saved as file ~undo.max
+Thu Dec 29 13:20:30 Saved as file ~undo.max
+Thu Dec 29 13:20:40 Saved as file ~undo.max
+Thu Dec 29 13:20:43 Saved as file ~undo.max
+Thu Dec 29 13:20:45 Saved as file ~undo.max
+Thu Dec 29 13:20:50 Saved as file ~undo.max
+Thu Dec 29 13:21:06 Saved as file ~undo.max
+Thu Dec 29 13:21:08 Saved as file ~undo.max
+Thu Dec 29 13:21:10 Saved as file ~undo.max
+Thu Dec 29 13:21:14 Saved as file ~undo.max
+Thu Dec 29 13:21:19 Saved as file ~undo.max
+Thu Dec 29 13:21:21 Saved as file ~undo.max
+Thu Dec 29 13:21:44 Saved as file ~undo.max
+Thu Dec 29 13:21:49 Saved as file ~undo.max
+Thu Dec 29 13:21:51 Saved as file ~undo.max
+Thu Dec 29 13:21:55 Saved as file ~undo.max
+Thu Dec 29 13:22:01 Saved as file ~undo.max
+Thu Dec 29 13:22:02 Saved as file ~undo.max
+Thu Dec 29 13:22:04 Saved as file ~undo.max
+Thu Dec 29 13:22:07 Saved as file ~undo.max
+Thu Dec 29 13:22:12 Saved as file ~undo.max
+Thu Dec 29 13:22:14 Saved as file ~undo.max
+Thu Dec 29 13:22:16 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:16 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:17 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:17 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIODOS_01.LLB
+Thu Dec 29 13:22:23 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:28 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:28 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:29 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:29 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:22:33 Saved as file ~undo.max
+Thu Dec 29 13:22:49 Saved as file ~undo.max
+Thu Dec 29 13:22:52 Saved as file BACKUP1.MAX
+Thu Dec 29 13:23:05 Saved as file ~undo.max
+Thu Dec 29 13:23:09 Saved as file ~undo.max
+Thu Dec 29 13:23:12 Saved as file ~undo.max
+Thu Dec 29 13:23:14 Saved as file ~undo.max
+Thu Dec 29 13:23:25 Saved as file ~undo.max
+Thu Dec 29 13:23:26 Saved as file ~undo.max
+Thu Dec 29 13:24:17 Saved as file ~undo.max
+Thu Dec 29 13:24:25 Saved as file ~undo.max
+Thu Dec 29 13:24:56 Saved as file ~undo.max
+Thu Dec 29 13:25:03 Saved as file ~undo.max
+Thu Dec 29 13:25:07 Saved as file ~undo.max
+Thu Dec 29 13:25:10 Saved as file ~undo.max
+Thu Dec 29 13:25:25 Saved as file ~undo.max
+Thu Dec 29 13:25:28 Saved as file ~undo.max
+Thu Dec 29 13:25:31 Saved as file ~undo.max
+Thu Dec 29 13:25:37 Saved as file ~undo.max
+Thu Dec 29 13:25:40 Saved as file ~undo.max
+Thu Dec 29 13:25:46 Saved as file ~undo.max
+Thu Dec 29 13:25:49 Saved as file ~undo.max
+Thu Dec 29 13:25:52 Saved as file ~undo.max
+Thu Dec 29 13:26:00 Saved as file ~undo.max
+Thu Dec 29 13:26:06 Saved as file ~undo.max
+Thu Dec 29 13:26:23 Saved as file ~undo.max
+Thu Dec 29 13:26:25 Saved as file ~undo.max
+Thu Dec 29 13:26:43 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 13:27:13 Saved as file ~undo.max
+Thu Dec 29 13:27:18 Saved as file ~undo.max
+Thu Dec 29 13:27:28 Saved as file ~undo.max
+Thu Dec 29 13:27:38 Saved as file ~undo.max
+Thu Dec 29 13:28:24 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 13:28:31 Saved as file ~undo.max
+Thu Dec 29 13:28:45 Saved as file ~undo.max
+Thu Dec 29 13:28:50 Saved as file ~undo.max
+Thu Dec 29 13:28:56 Saved as file ~undo.max
+Thu Dec 29 13:29:04 Saved as file ~undo.max
+Thu Dec 29 13:29:06 Saved as file ~undo.max
+Thu Dec 29 13:29:16 Saved as file ~undo.max
+Thu Dec 29 13:29:24 Saved as file ~undo.max
+Thu Dec 29 13:29:27 Saved as file ~undo.max
+Thu Dec 29 13:29:30 Saved as file ~undo.max
+Thu Dec 29 13:29:32 Saved as file ~undo.max
+Thu Dec 29 13:29:35 Saved as file ~undo.max
+Thu Dec 29 13:29:37 Saved as file ~undo.max
+Thu Dec 29 13:30:22 Saved as file ~undo.max
+Thu Dec 29 13:30:31 Saved as file ~undo.max
+Thu Dec 29 13:30:42 Saved as file ~undo.max
+Thu Dec 29 13:30:50 Saved as file ~undo.max
+Thu Dec 29 13:30:57 Saved as file ~undo.max
+Thu Dec 29 13:31:04 Saved as file ~undo.max
+Thu Dec 29 13:31:15 Saved as file ~undo.max
+Thu Dec 29 13:31:18 Saved as file ~undo.max
+Thu Dec 29 13:31:22 Saved as file ~undo.max
+Thu Dec 29 13:31:25 Saved as file ~undo.max
+Thu Dec 29 13:31:27 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 13:31:47 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 13:33:22 Saved as file BACKUP1.MAX
+Thu Dec 29 13:38:21 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 13:39:20 Saved as file BACKUP1.MAX
+Thu Dec 29 13:39:20 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 13:39:22 UserDiv from Layout.INI for AutoECO: 60
+Thu Dec 29 13:39:22 Loaded file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-1.MAX
+Thu Dec 29 13:39:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\MICROCONTROLADORES_01.LLB
+Thu Dec 29 13:39:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\INDUTOR_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PONTOS_SOLDA_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SELOS_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\VARISTORES_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\FIDUCIAL_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PONTE_RETIFICADORA_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SENSORES_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SENSORES_PRESSAO_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\POTENCIOMETROS_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\OPTOS_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TOMADAS_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CHAVE_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSMISSORES_RECEPTORES_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RELES_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\BATERIAS_01.LLB
+Thu Dec 29 13:39:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\ENCAPSULAMENTOS_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIODOS_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_1.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRIMPOT_MULTIVOLTAS_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIP_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DISSIPADORES_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSISTORES_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PECAS_GERAL_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\LOGOTIPO.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\JUMPER_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CRISTAL_01.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\FURACAO_1.LLB
+Thu Dec 29 13:39:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\REGULADORES_01.LLB
+Thu Dec 29 13:39:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CONECTORES_1.LLB
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BCON100T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BCON156T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BGA.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\CLCC.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DCON050T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DCON085T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIMM050F.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIMM050T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIN.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIP100B.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIP100T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DSUBT.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DSUBT_HD.LLB
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ECON100T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\FBUS.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ISA.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\JUMPER.LLB
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\LAYOUT.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\LCON100T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PC104.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCI.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCON100T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCON156T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PGA.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PLCC.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\QUAD.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\QUADB.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\RELAY.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\RF.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SBUS.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM050F.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM050T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM100F.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM100T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIP.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SM.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SOG.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SOJ.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\STIFF.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TELE.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_AXIAL.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CAP_P.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CYLND.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_DIODE.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_DISC.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_RAD.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TO.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TRAINING.LLB
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\VRES.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\WCON100T.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\XT.llb
+Thu Dec 29 13:39:25 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ZIGZAG.llb
+Thu Dec 29 13:39:27 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:39:27 Loaded file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:39:39 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:40:02 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:40:32 Saved as file ~undo.max
+Thu Dec 29 13:40:34 Saved as file ~undo.max
+Thu Dec 29 13:40:37 Saved as file ~undo.max
+Thu Dec 29 13:40:40 Saved as file ~undo.max
+Thu Dec 29 13:40:42 Saved as file ~undo.max
+Thu Dec 29 13:40:50 Saved as file ~undo.max
+Thu Dec 29 13:40:52 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:41:49 Saved as file ~undo.max
+Thu Dec 29 13:41:53 Saved as file ~undo.max
+Thu Dec 29 13:41:56 Saved as file ~undo.max
+Thu Dec 29 13:42:00 Saved as file ~undo.max
+Thu Dec 29 13:42:11 Saved as file ~undo.max
+Thu Dec 29 13:42:31 Saved as file ~undo.max
+Thu Dec 29 13:42:35 Saved as file ~undo.max
+Thu Dec 29 13:42:39 Saved as file ~undo.max
+Thu Dec 29 13:42:41 Saved as file ~undo.max
+Thu Dec 29 13:42:42 Saved as file ~undo.max
+Thu Dec 29 13:42:44 Saved as file ~undo.max
+Thu Dec 29 13:42:46 Saved as file ~undo.max
+Thu Dec 29 13:42:50 Saved as file ~undo.max
+Thu Dec 29 13:42:53 Saved as file ~undo.max
+Thu Dec 29 13:42:56 Saved as file ~undo.max
+Thu Dec 29 13:43:09 Saved as file ~undo.max
+Thu Dec 29 13:43:11 Saved as file ~undo.max
+Thu Dec 29 13:43:16 Saved as file ~undo.max
+Thu Dec 29 13:43:44 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:43:44 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:43:44 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:43:44 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:43:52 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PECAS_GERAL_01.LLB
+Thu Dec 29 13:43:52 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Thu Dec 29 13:43:54 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:43:55 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:43:55 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:43:57 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:43:58 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:44:01 Saved as file ~undo.max
+Thu Dec 29 13:44:23 Saved as file ~undo.max
+Thu Dec 29 13:44:25 Saved as file ~undo.max
+Thu Dec 29 13:44:28 Saved as file ~undo.max
+Thu Dec 29 13:44:36 Saved as file ~undo.max
+Thu Dec 29 13:44:39 Saved as file ~undo.max
+Thu Dec 29 13:44:44 Saved as file ~undo.max
+Thu Dec 29 13:44:46 Saved as file ~undo.max
+Thu Dec 29 13:44:59 Saved as file ~undo.max
+Thu Dec 29 13:45:02 Saved as file ~undo.max
+Thu Dec 29 13:45:08 Saved as file ~undo.max
+Thu Dec 29 13:45:18 Saved as file ~undo.max
+Thu Dec 29 13:45:21 Saved as file ~undo.max
+Thu Dec 29 13:45:26 Saved as file ~undo.max
+Thu Dec 29 13:45:36 Saved as file ~undo.max
+Thu Dec 29 13:45:39 Saved as file ~undo.max
+Thu Dec 29 13:45:41 Saved as file ~undo.max
+Thu Dec 29 13:45:44 Saved as file ~undo.max
+Thu Dec 29 13:45:48 Saved as file ~undo.max
+Thu Dec 29 13:45:50 Saved as file ~undo.max
+Thu Dec 29 13:45:52 Saved as file ~undo.max
+Thu Dec 29 13:45:55 Saved as file ~undo.max
+Thu Dec 29 13:45:58 Saved as file ~undo.max
+Thu Dec 29 13:46:12 Saved as file ~undo.max
+Thu Dec 29 13:46:18 Saved as file ~undo.max
+Thu Dec 29 13:46:23 Saved as file ~undo.max
+Thu Dec 29 13:46:32 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:46:57 Saved as file ~undo.max
+Thu Dec 29 13:47:02 Saved as file ~undo.max
+Thu Dec 29 13:47:05 Saved as file ~undo.max
+Thu Dec 29 13:47:08 Saved as file ~undo.max
+Thu Dec 29 13:47:09 Saved as file ~undo.max
+Thu Dec 29 13:47:11 Saved as file ~undo.max
+Thu Dec 29 13:47:16 Saved as file ~undo.max
+Thu Dec 29 13:47:19 Saved as file ~undo.max
+Thu Dec 29 13:47:22 Saved as file ~undo.max
+Thu Dec 29 13:47:27 Saved as file ~undo.max
+Thu Dec 29 13:47:36 Saved as file ~undo.max
+Thu Dec 29 13:47:44 Saved as file ~undo.max
+Thu Dec 29 13:47:46 Saved as file ~undo.max
+Thu Dec 29 13:47:48 Saved as file ~undo.max
+Thu Dec 29 13:47:51 Saved as file ~undo.max
+Thu Dec 29 13:47:59 Saved as file ~undo.max
+Thu Dec 29 13:48:01 Saved as file ~undo.max
+Thu Dec 29 13:48:08 Saved as file ~undo.max
+Thu Dec 29 13:48:10 Saved as file ~undo.max
+Thu Dec 29 13:48:15 Saved as file ~undo.max
+Thu Dec 29 13:48:17 Saved as file ~undo.max
+Thu Dec 29 13:48:19 Saved as file ~undo.max
+Thu Dec 29 13:48:38 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:50:46 Saved as file BACKUP1.MAX
+Thu Dec 29 13:51:37 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:54:22 Saved as file BACKUP1.MAX
+Thu Dec 29 13:54:22 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:54:23 UserDiv from Layout.INI for AutoECO: 60
+Thu Dec 29 13:54:24 Loaded file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\MICROCONTROLADORES_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\INDUTOR_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PONTOS_SOLDA_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SELOS_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\VARISTORES_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\FIDUCIAL_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PONTE_RETIFICADORA_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SENSORES_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SENSORES_PRESSAO_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\POTENCIOMETROS_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\OPTOS_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TOMADAS_01.LLB
+Thu Dec 29 13:54:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CHAVE_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSMISSORES_RECEPTORES_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RELES_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\BATERIAS_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\ENCAPSULAMENTOS_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIODOS_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_1.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRIMPOT_MULTIVOLTAS_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIP_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DISSIPADORES_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSISTORES_01.LLB
+Thu Dec 29 13:54:25 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PECAS_GERAL_01.LLB
+Thu Dec 29 13:54:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Thu Dec 29 13:54:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\LOGOTIPO.LLB
+Thu Dec 29 13:54:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\JUMPER_01.LLB
+Thu Dec 29 13:54:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CRISTAL_01.LLB
+Thu Dec 29 13:54:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\FURACAO_1.LLB
+Thu Dec 29 13:54:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\REGULADORES_01.LLB
+Thu Dec 29 13:54:26 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CONECTORES_1.LLB
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BCON100T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BCON156T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BGA.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\CLCC.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DCON050T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DCON085T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIMM050F.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIMM050T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIN.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIP100B.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIP100T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DSUBT.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DSUBT_HD.LLB
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ECON100T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\FBUS.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ISA.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\JUMPER.LLB
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\LAYOUT.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\LCON100T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PC104.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCI.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCON100T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCON156T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PGA.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PLCC.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\QUAD.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\QUADB.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\RELAY.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\RF.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SBUS.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM050F.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM050T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM100F.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM100T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIP.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SM.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SOG.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SOJ.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\STIFF.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TELE.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_AXIAL.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CAP_P.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CYLND.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_DIODE.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_DISC.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_RAD.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TO.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TRAINING.LLB
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\VRES.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\WCON100T.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\XT.llb
+Thu Dec 29 13:54:26 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ZIGZAG.llb
+Thu Dec 29 13:54:27 Loaded file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:54:27 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:54:27 Loaded file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:55:51 Saved as file ~undo.max
+Thu Dec 29 13:56:01 Saved as file ~undo.max
+Thu Dec 29 13:56:08 Saved as file ~undo.max
+Thu Dec 29 13:56:15 Saved as file ~undo.max
+Thu Dec 29 13:56:16 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:56:50 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 13:58:44 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:58:44 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:58:44 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:58:44 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:58:51 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Thu Dec 29 13:58:52 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:58:53 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:58:54 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:58:54 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:58:56 Saved as file ~undo.max
+Thu Dec 29 13:59:07 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:07 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:07 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:07 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:13 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Thu Dec 29 13:59:14 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:14 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:15 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:15 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:15 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:16 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:16 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:17 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:17 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:18 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:18 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:19 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:19 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:19 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:20 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:22 Saved as file ~undo.max
+Thu Dec 29 13:59:33 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:33 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:34 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:34 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:38 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Thu Dec 29 13:59:39 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:40 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:41 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:41 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:42 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:42 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Thu Dec 29 13:59:47 Saved as file ~undo.max
+Thu Dec 29 14:00:39 Saved as file ~undo.max
+Thu Dec 29 14:00:41 Saved as file ~undo.max
+Thu Dec 29 14:00:48 Saved as file ~undo.max
+Thu Dec 29 14:01:04 Saved as file ~undo.max
+Thu Dec 29 14:01:18 Saved as file ~undo.max
+Thu Dec 29 14:01:22 Saved as file ~undo.max
+Thu Dec 29 14:01:24 Saved as file ~undo.max
+Thu Dec 29 14:01:26 Saved as file ~undo.max
+Thu Dec 29 14:01:28 Saved as file ~undo.max
+Thu Dec 29 14:01:31 Saved as file ~undo.max
+Thu Dec 29 14:01:33 Saved as file ~undo.max
+Thu Dec 29 14:01:36 Saved as file ~undo.max
+Thu Dec 29 14:01:40 Saved as file ~undo.max
+Thu Dec 29 14:01:42 Saved as file ~undo.max
+Thu Dec 29 14:01:46 Saved as file ~undo.max
+Thu Dec 29 14:01:49 Saved as file ~undo.max
+Thu Dec 29 14:02:04 Saved as file ~undo.max
+Thu Dec 29 14:02:06 Saved as file ~undo.max
+Thu Dec 29 14:02:10 Saved as file ~undo.max
+Thu Dec 29 14:02:22 Saved as file ~undo.max
+Thu Dec 29 14:02:24 Saved as file ~undo.max
+Thu Dec 29 14:02:30 Saved as file ~undo.max
+Thu Dec 29 14:02:34 Saved as file ~undo.max
+Thu Dec 29 14:02:40 Saved as file ~undo.max
+Thu Dec 29 14:02:43 Saved as file ~undo.max
+Thu Dec 29 14:02:46 Saved as file ~undo.max
+Thu Dec 29 14:02:49 Saved as file ~undo.max
+Thu Dec 29 14:03:09 Saved as file ~undo.max
+Thu Dec 29 14:03:13 Saved as file ~undo.max
+Thu Dec 29 14:03:16 Saved as file ~undo.max
+Thu Dec 29 14:03:19 Saved as file ~undo.max
+Thu Dec 29 14:03:21 Saved as file ~undo.max
+Thu Dec 29 14:03:26 Saved as file ~undo.max
+Thu Dec 29 14:03:28 Saved as file ~undo.max
+Thu Dec 29 14:03:31 Saved as file ~undo.max
+Thu Dec 29 14:03:35 Saved as file ~undo.max
+Thu Dec 29 14:03:36 Saved as file ~undo.max
+Thu Dec 29 14:03:38 Saved as file ~undo.max
+Thu Dec 29 14:03:50 Saved as file ~undo.max
+Thu Dec 29 14:03:51 Saved as file ~undo.max
+Thu Dec 29 14:03:57 Saved as file ~undo.max
+Thu Dec 29 14:04:01 Saved as file ~undo.max
+Thu Dec 29 14:04:03 Saved as file ~undo.max
+Thu Dec 29 14:04:07 Saved as file ~undo.max
+Thu Dec 29 14:04:09 Saved as file ~undo.max
+Thu Dec 29 14:04:11 Saved as file ~undo.max
+Thu Dec 29 14:04:17 Saved as file ~undo.max
+Thu Dec 29 14:04:19 Saved as file ~undo.max
+Thu Dec 29 14:04:20 Saved as file ~undo.max
+Thu Dec 29 14:04:21 Saved as file ~undo.max
+Thu Dec 29 14:04:25 Saved as file ~undo.max
+Thu Dec 29 14:04:28 Saved as file ~undo.max
+Thu Dec 29 14:04:34 Saved as file ~undo.max
+Thu Dec 29 14:04:36 Saved as file ~undo.max
+Thu Dec 29 14:04:40 Saved as file ~undo.max
+Thu Dec 29 14:04:44 Saved as file ~undo.max
+Thu Dec 29 14:04:47 Saved as file ~undo.max
+Thu Dec 29 14:04:50 Saved as file ~undo.max
+Thu Dec 29 14:04:53 Saved as file ~undo.max
+Thu Dec 29 14:04:57 Saved as file ~undo.max
+Thu Dec 29 14:05:06 Saved as file ~undo.max
+Thu Dec 29 14:05:32 Saved as file ~undo.max
+Thu Dec 29 14:05:35 Saved as file ~undo.max
+Thu Dec 29 14:05:40 Saved as file ~undo.max
+Thu Dec 29 14:05:42 Saved as file ~undo.max
+Thu Dec 29 14:05:44 Saved as file ~undo.max
+Thu Dec 29 14:05:54 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 14:06:49 Saved as file ~undo.max
+Thu Dec 29 14:06:52 Saved as file ~undo.max
+Thu Dec 29 14:06:55 Saved as file ~undo.max
+Thu Dec 29 14:06:57 Saved as file ~undo.max
+Thu Dec 29 14:07:00 Saved as file ~undo.max
+Thu Dec 29 14:07:02 Saved as file ~undo.max
+Thu Dec 29 14:07:05 Saved as file ~undo.max
+Thu Dec 29 14:07:07 Saved as file ~undo.max
+Thu Dec 29 14:07:10 Saved as file ~undo.max
+Thu Dec 29 14:07:24 Saved as file ~undo.max
+Thu Dec 29 14:07:27 Saved as file ~undo.max
+Thu Dec 29 14:07:31 Saved as file ~undo.max
+Thu Dec 29 14:07:34 Saved as file ~undo.max
+Thu Dec 29 14:07:36 Saved as file ~undo.max
+Thu Dec 29 14:07:52 Saved as file ~undo.max
+Thu Dec 29 14:07:52 Saved as file BACKUP1.MAX
+Thu Dec 29 14:07:54 Saved as file ~undo.max
+Thu Dec 29 14:07:55 Saved as file ~undo.max
+Thu Dec 29 14:07:59 Saved as file ~undo.max
+Thu Dec 29 14:08:03 Saved as file ~undo.max
+Thu Dec 29 14:08:06 Saved as file ~undo.max
+Thu Dec 29 14:08:14 Saved as file ~undo.max
+Thu Dec 29 14:08:17 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 14:18:22 Saved as file BACKUP1.MAX
+Thu Dec 29 14:18:29 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 14:20:17 Saved as file BACKUP1.MAX
+Thu Dec 29 14:20:17 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 14:20:21 UserDiv from Layout.INI for AutoECO: 60
+Thu Dec 29 14:20:21 Loaded file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-2.MAX
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\MICROCONTROLADORES_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\INDUTOR_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PONTOS_SOLDA_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SELOS_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\VARISTORES_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\FIDUCIAL_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PONTE_RETIFICADORA_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SENSORES_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\SENSORES_PRESSAO_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\POTENCIOMETROS_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\OPTOS_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TOMADAS_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CHAVE_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSMISSORES_RECEPTORES_01.LLB
+Thu Dec 29 14:20:22 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RELES_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\BATERIAS_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\ENCAPSULAMENTOS_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIODOS_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_1.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\RESISTORES_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRIMPOT_MULTIVOLTAS_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DIP_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\DISSIPADORES_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\TRANSISTORES_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\PECAS_GERAL_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\LOGOTIPO.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\JUMPER_01.LLB
+Thu Dec 29 14:20:23 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CRISTAL_01.LLB
+Thu Dec 29 14:20:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\FURACAO_1.LLB
+Thu Dec 29 14:20:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\REGULADORES_01.LLB
+Thu Dec 29 14:20:24 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CONECTORES_1.LLB
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BCON100T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BCON156T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\BGA.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\CLCC.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DCON050T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DCON085T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIMM050F.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIMM050T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIN.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIP100B.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DIP100T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DSUBT.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\DSUBT_HD.LLB
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ECON100T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\FBUS.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ISA.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\JUMPER.LLB
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\LAYOUT.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\LCON100T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PC104.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCI.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCON100T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PCON156T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PGA.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\PLCC.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\QUAD.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\QUADB.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\RELAY.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\RF.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SBUS.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM050F.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM050T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM100F.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIMM100T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SIP.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SM.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SOG.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\SOJ.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\STIFF.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TELE.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_AXIAL.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CAP_P.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_CYLND.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_DIODE.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_DISC.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TM_RAD.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TO.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\TRAINING.LLB
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\VRES.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\WCON100T.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\XT.llb
+Thu Dec 29 14:20:24 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\library\ZIGZAG.llb
+Thu Dec 29 14:20:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:20:26 Loaded file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:20:34 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:21:57 Saved as file ~undo.max
+Thu Dec 29 14:22:16 Saved as file ~undo.max
+Thu Dec 29 14:22:19 Saved as file ~undo.max
+Thu Dec 29 14:22:21 Saved as file ~undo.max
+Thu Dec 29 14:22:27 Saved as file ~undo.max
+Thu Dec 29 14:22:34 Saved as file ~undo.max
+Thu Dec 29 14:22:37 Saved as file ~undo.max
+Thu Dec 29 14:24:03 Saved as file ~undo.max
+Thu Dec 29 14:24:41 Saved as file ~undo.max
+Thu Dec 29 14:24:47 Saved as file ~undo.max
+Thu Dec 29 14:24:50 Saved as file ~undo.max
+Thu Dec 29 14:25:04 Saved as file ~undo.max
+Thu Dec 29 14:25:08 Saved as file ~undo.max
+Thu Dec 29 14:25:20 Saved as file ~undo.max
+Thu Dec 29 14:25:29 Saved as file ~undo.max
+Thu Dec 29 14:25:34 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:25:45 Saved as file ~undo.max
+Thu Dec 29 14:25:57 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:26:05 Saved as file ~undo.max
+Thu Dec 29 14:26:06 Saved as file ~undo.max
+Thu Dec 29 14:26:09 Saved as file ~undo.max
+Thu Dec 29 14:26:11 Saved as file ~undo.max
+Thu Dec 29 14:26:14 Saved as file ~undo.max
+Thu Dec 29 14:26:19 Saved as file ~undo.max
+Thu Dec 29 14:26:44 Saved as file ~undo.max
+Thu Dec 29 14:26:49 Saved as file ~undo.max
+Thu Dec 29 14:26:59 Saved as file ~undo.max
+Thu Dec 29 14:27:06 Saved as file ~undo.max
+Thu Dec 29 14:27:12 Saved as file ~undo.max
+Thu Dec 29 14:27:14 Saved as file ~undo.max
+Thu Dec 29 14:28:35 Saved as file ~undo.max
+Thu Dec 29 14:28:36 Saved as file ~undo.max
+Thu Dec 29 14:28:38 Saved as file ~undo.max
+Thu Dec 29 14:28:39 Saved as file ~undo.max
+Thu Dec 29 14:28:41 Saved as file ~undo.max
+Thu Dec 29 14:28:45 Saved as file ~undo.max
+Thu Dec 29 14:29:09 Saved as file ~undo.max
+Thu Dec 29 14:29:12 Saved as file ~undo.max
+Thu Dec 29 14:29:18 Saved as file ~undo.max
+Thu Dec 29 14:29:21 Saved as file ~undo.max
+Thu Dec 29 14:29:25 Saved as file ~undo.max
+Thu Dec 29 14:29:27 Saved as file ~undo.max
+Thu Dec 29 14:29:29 Saved as file ~undo.max
+Thu Dec 29 14:29:35 Saved as file ~undo.max
+Thu Dec 29 14:29:38 Saved as file ~undo.max
+Thu Dec 29 14:29:48 Saved as file ~undo.max
+Thu Dec 29 14:29:50 Saved as file ~undo.max
+Thu Dec 29 14:29:56 Saved as file ~undo.max
+Thu Dec 29 14:30:01 Saved as file ~undo.max
+Thu Dec 29 14:30:05 Saved as file ~undo.max
+Thu Dec 29 14:30:20 Saved as file ~undo.max
+Thu Dec 29 14:31:03 Saved as file ~undo.max
+Thu Dec 29 14:31:56 Saved as file ~undo.max
+Thu Dec 29 14:32:07 Saved as file ~undo.max
+Thu Dec 29 14:32:13 Saved as file ~undo.max
+Thu Dec 29 14:32:25 Saved as file ~undo.max
+Thu Dec 29 14:32:29 Saved as file ~undo.max
+Thu Dec 29 14:32:32 Saved as file ~undo.max
+Thu Dec 29 14:32:34 Saved as file ~undo.max
+Thu Dec 29 14:32:37 Saved as file ~undo.max
+Thu Dec 29 14:32:49 Saved as file ~undo.max
+Thu Dec 29 14:32:52 Saved as file ~undo.max
+Thu Dec 29 14:32:56 Saved as file ~undo.max
+Thu Dec 29 14:33:00 Saved as file ~undo.max
+Thu Dec 29 14:33:01 Saved as file ~undo.max
+Thu Dec 29 14:33:03 Saved as file ~undo.max
+Thu Dec 29 14:33:06 Saved as file ~undo.max
+Thu Dec 29 14:33:10 Saved as file ~undo.max
+Thu Dec 29 14:33:34 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:35:54 Saved as file ~undo.max
+Thu Dec 29 14:36:06 Saved as file ~undo.max
+Thu Dec 29 14:36:10 Saved as file ~undo.max
+Thu Dec 29 14:36:12 Saved as file ~undo.max
+Thu Dec 29 14:36:14 Saved as file ~undo.max
+Thu Dec 29 14:36:30 Saved as file BACKUP1.MAX
+Thu Dec 29 14:36:45 Saved as file ~undo.max
+Thu Dec 29 14:36:48 Saved as file ~undo.max
+Thu Dec 29 14:36:51 Saved as file ~undo.max
+Thu Dec 29 14:36:57 Saved as file ~undo.max
+Thu Dec 29 14:37:12 Saved as file ~undo.max
+Thu Dec 29 14:37:34 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:38:04 Saved as file ~undo.max
+Thu Dec 29 14:38:09 Saved as file ~undo.max
+Thu Dec 29 14:38:13 Saved as file ~undo.max
+Thu Dec 29 14:38:16 Saved as file ~undo.max
+Thu Dec 29 14:38:18 Saved as file ~undo.max
+Thu Dec 29 14:38:24 Saved as file ~undo.max
+Thu Dec 29 14:38:26 Saved as file ~undo.max
+Thu Dec 29 14:38:30 Saved as file ~undo.max
+Thu Dec 29 14:38:35 Saved as file ~undo.max
+Thu Dec 29 14:38:38 Saved as file ~undo.max
+Thu Dec 29 14:38:45 Saved as file ~undo.max
+Thu Dec 29 14:38:58 Saved as file ~undo.max
+Thu Dec 29 14:39:02 Saved as file ~undo.max
+Thu Dec 29 14:39:09 Saved as file ~undo.max
+Thu Dec 29 14:39:10 Saved as file ~undo.max
+Thu Dec 29 14:39:13 Saved as file ~undo.max
+Thu Dec 29 14:39:23 Saved as file ~undo.max
+Thu Dec 29 14:39:44 Saved as file ~undo.max
+Thu Dec 29 14:39:57 Saved as file ~undo.max
+Thu Dec 29 14:39:59 Saved as file ~undo.max
+Thu Dec 29 14:40:02 Saved as file ~undo.max
+Thu Dec 29 14:40:05 Saved as file ~undo.max
+Thu Dec 29 14:40:07 Saved as file ~undo.max
+Thu Dec 29 14:40:17 Saved as file ~undo.max
+Thu Dec 29 14:40:20 Saved as file ~undo.max
+Thu Dec 29 14:40:23 Saved as file ~undo.max
+Thu Dec 29 14:40:25 Saved as file ~undo.max
+Thu Dec 29 14:40:28 Saved as file ~undo.max
+Thu Dec 29 14:40:33 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:40:50 Saved as file ~undo.max
+Thu Dec 29 14:41:00 Saved as file ~undo.max
+Thu Dec 29 14:41:02 Saved as file ~undo.max
+Thu Dec 29 14:41:04 Saved as file ~undo.max
+Thu Dec 29 14:41:14 Saved as file ~undo.max
+Thu Dec 29 14:41:15 Saved as file ~undo.max
+Thu Dec 29 14:41:18 Saved as file ~undo.max
+Thu Dec 29 14:41:21 Saved as file ~undo.max
+Thu Dec 29 14:41:32 Saved as file ~undo.max
+Thu Dec 29 14:41:37 Saved as file ~undo.max
+Thu Dec 29 14:41:39 Saved as file ~undo.max
+Thu Dec 29 14:41:41 Saved as file ~undo.max
+Thu Dec 29 14:41:43 Saved as file ~undo.max
+Thu Dec 29 14:41:46 Saved as file ~undo.max
+Thu Dec 29 14:42:27 Saved as file ~undo.max
+Thu Dec 29 14:42:58 Saved as file ~undo.max
+Thu Dec 29 14:43:01 Saved as file ~undo.max
+Thu Dec 29 14:43:10 Saved as file ~undo.max
+Thu Dec 29 14:43:19 Saved as file ~undo.max
+Thu Dec 29 14:43:21 Saved as file ~undo.max
+Thu Dec 29 14:43:24 Saved as file ~undo.max
+Thu Dec 29 14:43:28 Saved as file ~undo.max
+Thu Dec 29 14:43:36 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:44:06 Saved as file ~undo.max
+Thu Dec 29 14:44:11 Saved as file ~undo.max
+Thu Dec 29 14:44:15 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:44:43 Saved as file ~undo.max
+Thu Dec 29 14:44:46 Saved as file ~undo.max
+Thu Dec 29 14:44:51 Saved as file ~undo.max
+Thu Dec 29 14:44:56 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:45:40 Saved as file ~undo.max
+Thu Dec 29 14:45:43 Saved as file ~undo.max
+Thu Dec 29 14:45:46 Saved as file ~undo.max
+Thu Dec 29 14:45:49 Saved as file ~undo.max
+Thu Dec 29 14:46:17 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:46:40 Saved as file ~undo.max
+Thu Dec 29 14:46:47 Saved as file ~undo.max
+Thu Dec 29 14:46:51 Saved as file ~undo.max
+Thu Dec 29 14:46:54 Saved as file ~undo.max
+Thu Dec 29 14:46:56 Saved as file ~undo.max
+Thu Dec 29 14:47:00 Saved as file BACKUP1.MAX
+Thu Dec 29 14:47:03 Saved as file ~undo.max
+Thu Dec 29 14:47:05 Saved as file ~undo.max
+Thu Dec 29 14:47:20 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:47:35 Saved as file ~undo.max
+Thu Dec 29 14:48:02 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:49:06 Saved as file ~undo.max
+Thu Dec 29 14:49:10 Saved as file ~undo.max
+Thu Dec 29 14:50:15 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:50:26 Saved as file ~undo.max
+Thu Dec 29 14:50:30 Saved as file ~undo.max
+Thu Dec 29 14:50:32 Saved as file ~undo.max
+Thu Dec 29 14:50:38 Saved as file ~undo.max
+Thu Dec 29 14:50:43 Saved as file ~undo.max
+Thu Dec 29 14:50:47 Saved as file ~undo.max
+Thu Dec 29 14:50:50 Saved as file ~undo.max
+Thu Dec 29 14:51:01 Saved as file ~undo.max
+Thu Dec 29 14:51:03 Saved as file ~undo.max
+Thu Dec 29 14:51:15 Saved as file ~undo.max
+Thu Dec 29 14:51:20 Saved as file ~undo.max
+Thu Dec 29 14:51:47 Saved as file ~undo.max
+Thu Dec 29 14:51:52 Saved as file ~undo.max
+Thu Dec 29 14:51:56 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:52:13 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:56:00 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:56:39 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 14:57:30 Saved as file BACKUP1.MAX
+Thu Dec 29 15:08:00 Saved as file BACKUP1.MAX
+Thu Dec 29 15:09:27 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:10:07 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:10:49 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:11:54 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:12:49 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:18:30 Saved as file BACKUP1.MAX
+Thu Dec 29 15:19:53 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:22:27 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:27:36 Saved as file ~undo.max
+Thu Dec 29 15:27:54 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:28:49 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:29:00 Saved as file BACKUP1.MAX
+Thu Dec 29 15:30:59 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:31:37 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:34:11 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:34:34 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:35:56 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:36:33 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:38:50 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:39:30 Saved as file BACKUP1.MAX
+Thu Dec 29 15:41:54 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:50:00 Saved as file BACKUP1.MAX
+Thu Dec 29 15:50:57 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:51:47 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:52:10 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:53:56 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:55:42 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:56:19 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 15:58:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:00:30 Saved as file BACKUP1.MAX
+Thu Dec 29 16:00:57 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:03:34 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:10:25 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:11:00 Saved as file BACKUP1.MAX
+Thu Dec 29 16:21:30 Saved as file BACKUP1.MAX
+Thu Dec 29 16:22:07 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:23:04 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:24:44 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:25:44 Saved as file ~undo.max
+Thu Dec 29 16:27:49 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:29:57 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:32:00 Saved as file BACKUP1.MAX
+Thu Dec 29 16:32:33 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:36:47 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:37:06 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:39:33 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:42:23 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:42:30 Saved as file BACKUP1.MAX
+Thu Dec 29 16:43:34 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:48:23 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:49:28 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:50:55 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:51:11 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:53:00 Saved as file BACKUP1.MAX
+Thu Dec 29 16:54:03 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:54:25 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:56:02 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 16:56:39 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:03:30 Saved as file BACKUP1.MAX
+Thu Dec 29 17:04:16 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:08:17 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:09:28 Saved as file ~undo.max
+Thu Dec 29 17:10:22 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:14:00 Saved as file BACKUP1.MAX
+Thu Dec 29 17:15:50 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:19:58 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:22:10 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:26:30 Saved as file BACKUP1.MAX
+Thu Dec 29 17:30:24 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:32:37 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:33:38 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:33:51 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:37:00 Saved as file BACKUP1.MAX
+Thu Dec 29 17:39:01 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:41:12 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:46:36 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:47:30 Saved as file BACKUP1.MAX
+Thu Dec 29 17:49:10 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:50:25 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Thu Dec 29 17:51:20 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:11:23 Saved as file BACKUP1.MAX
+Fri Dec 30 08:21:52 Saved as file BACKUP1.MAX
+Fri Dec 30 08:22:11 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:23:39 Saved as file ~undo.max
+Fri Dec 30 08:24:36 Saved as file ~undo.max
+Fri Dec 30 08:24:58 Saved as file ~undo.max
+Fri Dec 30 08:25:07 Saved as file ~undo.max
+Fri Dec 30 08:25:48 Saved as file ~undo.max
+Fri Dec 30 08:25:56 Saved as file ~undo.max
+Fri Dec 30 08:26:24 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:27:41 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:32:23 Saved as file BACKUP1.MAX
+Fri Dec 30 08:32:32 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:35:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:37:24 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:40:28 Saved as file ~undo.max
+Fri Dec 30 08:40:31 Saved as file ~undo.max
+Fri Dec 30 08:40:34 Saved as file ~undo.max
+Fri Dec 30 08:40:37 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:42:53 Saved as file BACKUP1.MAX
+Fri Dec 30 08:46:27 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:48:30 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:48:45 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:51:20 Saved as file ~undo.max
+Fri Dec 30 08:51:24 Saved as file ~undo.max
+Fri Dec 30 08:51:27 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:53:23 Saved as file BACKUP1.MAX
+Fri Dec 30 08:54:20 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:54:37 Saved as file ~undo.max
+Fri Dec 30 08:54:38 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:55:11 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:56:28 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:57:18 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:57:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:58:16 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:58:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:59:00 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:59:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 08:59:43 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 09:00:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 09:04:04 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Fri Dec 30 09:04:53 Saved as file BACKUP1.MAX
+Fri Dec 30 09:05:10 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:22:05 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:22:20 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:27:29 Saved as file BACKUP1.MAX
+Mon Jan 02 09:35:47 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:38:03 Saved as file BACKUP1.MAX
+Mon Jan 02 09:39:48 Saved as file ~undo.max
+Mon Jan 02 09:42:19 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:44:05 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:44:16 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:45:14 Saved as file ~undo.max
+Mon Jan 02 09:45:24 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:47:01 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:48:38 Saved as file BACKUP1.MAX
+Mon Jan 02 09:49:08 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:52:03 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:52:45 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:53:58 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:54:39 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:56:09 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 09:59:07 Saved as file BACKUP1.MAX
+Mon Jan 02 10:05:06 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:06:48 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Mon Jan 02 10:06:48 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Mon Jan 02 10:06:56 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\CAPACITORES.LLB
+Mon Jan 02 10:06:56 Loaded file O:\ORCADOK\BIBLIOTECAS\PLACA\LOGOTIPO.LLB
+Mon Jan 02 10:06:58 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Mon Jan 02 10:06:59 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Mon Jan 02 10:07:00 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Mon Jan 02 10:07:11 Saved as file ~undo.max
+Mon Jan 02 10:08:07 Saved as file ~undo.max
+Mon Jan 02 10:08:17 Saved as file ~undo.max
+Mon Jan 02 10:08:46 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:09:19 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:09:55 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:10:07 Saved as file BACKUP1.MAX
+Mon Jan 02 10:10:26 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:11:03 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:11:20 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:12:13 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:13:50 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:14:13 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:14:28 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:14:49 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:15:46 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:17:28 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:20:16 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Mon Jan 02 10:20:16 Loaded file C:\OrCAD\OrCAD_10.3\tools\Layout_Plus\data\template.imp
+Mon Jan 02 10:20:22 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:20:59 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:21:07 Saved as file BACKUP1.MAX
+Mon Jan 02 10:21:14 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:21:38 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:22:13 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:22:29 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:22:38 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:23:00 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:23:15 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:23:51 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:24:18 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:24:50 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:25:04 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:25:28 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:27:03 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX
+Mon Jan 02 10:28:04 Saved as file O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01-3.MAX

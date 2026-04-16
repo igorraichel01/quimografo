@@ -1,0 +1,196 @@
+AutoECO Report
+FILE-A: C:\ORCAD\ORCAD_10.3\TOOLS\LAYOUT_PLUS\DATA\DEFAULT.TCH
+FILE-B: O:\PROJETOS\CL\CL035\CL035_03_01\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\TESTE_PCB_LAYOUT_ORCAD_10_3\CL035_03_01.MNL
+If "*EOF*" immediately follows, no changes were made
+Adding package CAP
+Adding package RESISTOR
+Adding package CAP_NP
+Adding package BC547
+Adding package LM324
+Adding package CON6
+Adding package C:\ORCAD\ORCAD_10.3\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB/CAP NP
+Adding package CON9
+Adding package CON3
+Adding package LM78L12
+Adding package 4052_02
+Adding package FINDER_30_22_5V_01
+Adding package CON10A
+Adding package LM7912
+Adding package DIODE
+Adding component C22
+Found footprint CYL/D.300/LS.100/.031 from PRT file for part CAP, comp C22
+Adding component R33
+Found footprint AX/.400X.100/.031 from PRT file for part RESISTOR, comp R33
+Adding component R38
+Adding component C5
+Found footprint RAD/.400X.150/LS.200/.031 from PRT file for part CAP_NP, comp C5
+Adding component C9
+Adding component C23
+Adding component R24
+Adding component Q1
+Found footprint TO218AC from PRT file for part BC547, comp Q1
+Adding component R34
+Adding component R35
+Adding component R19
+Adding component R1
+Adding component C24
+Adding component R50
+Adding component R36
+Adding component C6
+Adding component R23
+Adding component R20
+Adding component U4
+Found footprint DIP.100/14/W.300/L.700 from PRT file for part LM324, comp U4
+Adding component U2
+Adding component R4
+Adding component C25
+Adding component R18
+Adding component R25
+Adding component CON2
+Found footprint DINC/MIN_TM/6 from PRT file for part CON6, comp CON2
+Adding component R27
+Adding component R5
+Adding component C26
+Adding component R46
+Adding component C16
+Adding component R17
+Adding component R26
+Adding component R29
+Adding component R2
+Adding component C27
+Adding component R48
+Adding component C11
+Adding component C17
+Adding component R28
+Adding component U5
+Adding component R11
+Adding component R31
+Adding component R3
+Adding component U1
+Adding component R47
+Adding component C18
+Adding component R30
+Adding component R8
+Adding component CON1
+Found footprint PS2_PLACA_CABO_2 from PRT file for part CON9, comp CON1
+Adding component R49
+Adding component C19
+Adding component R32
+Adding component R21
+Adding component R9
+Adding component C7
+Adding component C20
+Adding component R22
+Adding component U3
+Adding component CON3
+Found footprint PCM2_03 from PRT file for part CON3, comp CON3
+Adding component R6
+Adding component C21
+Adding component R45
+Adding component R13
+Adding component C10
+Adding component R12
+Adding component R43
+Adding component R42
+Adding component U7
+Found footprint L78LXX from PRT file for part LM78L12, comp U7
+Adding component R15
+Adding component R14
+Adding component R7
+Adding component U6
+Found footprint CI_DIP.100/16/W.300/L.800 from PRT file for part 4052_02, comp U6
+Adding component R41
+Adding component R16
+Adding component U8
+Adding component R10
+Adding component R39
+Adding component LS1
+Found library footprint with same name as part FINDER_30_22_5V_01
+Adding component C8
+Adding component CON5
+Found footprint BLKCON.100/VH/TM2OE/W.200/10_02 from PRT file for part CON10A, comp CON5
+Adding component C13
+Adding component C4
+Adding component U9
+Found footprint TO202AB from PRT file for part LM7912, comp U9
+Adding component C1
+Adding component C14
+Adding component R40
+Adding component D1
+Found footprint AX/.300X.100/.028 from PRT file for part DIODE, comp D1
+Adding component C12
+Adding component CON4
+Adding component C2
+Adding component U10
+Adding component R37
+Adding component C15
+Adding component R44
+Adding component C3
+Adding net PNEUMOGRAFO
+Adding net +5V_INT
+Adding net N180427
+Adding net N180739
+Adding net N180713
+Adding net N181959
+Adding net N180773
+Adding net N180519
+Adding net N182497
+Adding net N180959
+Adding net N181037
+Adding net N181097
+Adding net X10
+Adding net N182253
+Adding net N180747
+Adding net N181317
+Adding net N181345
+Adding net N181073
+Adding net N180227
+Adding net N181427
+Adding net N182481
+Adding net N182661
+Adding net -5V
+Adding net N181679
+Adding net +12V
+Adding net +5V
+Adding net GND
+Adding net X5
+Adding net N182509
+Adding net B
+Adding net SENSOR
+Adding net N181337
+Adding net N181449
+Adding net A
+Adding net N180515
+Adding net -12V
+Adding net X50
+Adding net IN_FILTRO
+Adding net N181159
+Adding net N181671
+Adding net N181313
+Adding net N180971
+Adding net N180407
+Adding net N181635
+Adding net N203399
+Adding net RELE
+Adding net N203465
+Adding net PWM_OUT
+Adding net PV
+Adding net RD0
+Adding net RD1
+Adding net +V
+Adding net QUIMOGRAFO
+Adding net -V
+Adding net N187201
+Adding net N187217
+Adding net N186527
+Adding net N186415
+Adding net +S
+Adding net N186419
+Adding net N186523
+Adding net N187193
+Adding net -S
+Adding net N186447
+Adding net INTERFACE
+Deleting net DEFAULT
+*EOF*
+No errors found

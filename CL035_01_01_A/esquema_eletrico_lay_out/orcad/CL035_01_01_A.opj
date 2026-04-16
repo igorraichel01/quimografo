@@ -1,0 +1,37 @@
+(ExpressProject "CL035_01_01_A"
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (NoModify)
+    (File ".\cl035_01_01_a.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x"))
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\cl035_01_01_a.dsn")
+      (Path "Design Resources" ".\cl035_01_01_a.dsn" "SCHEMATIC1")
+      (Select "Design Resources" ".\cl035_01_01_a.dsn" "SCHEMATIC1" "PAGE1"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -4 -23 0 200 0 269"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 88 1236 88 384")
+        (Scroll "-69 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "O:\PROJETOS\CL\CL035\CL035_01_01_A\ESQUEMA_ELETRICO_LAY_OUT\ORCAD\CL035_01_01_A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1")))
+  (MPSSessionName "fabio"))
